@@ -297,6 +297,15 @@ input[type=range]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 
 footer { margin-top: 40px; font-size: 12.5px; color: var(--quiet); line-height: 1.6; }
 footer p { margin: 0 0 8px; max-width: 80ch; }
 footer strong { color: var(--text); font-weight: 600; }
+
+/* page nav + cross-link */
+.topnav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.topnav a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; background: var(--fill); color: var(--quiet); font-size: 13.5px; font-weight: 600; text-decoration: none; }
+.topnav a:hover { color: var(--text); }
+.topnav a[aria-current="page"] { background: var(--key); color: var(--on-key); }
+.topnav a:focus-visible { outline: 2px solid var(--key); outline-offset: 2px; }
+.page-link { font-weight: 600; text-underline-offset: 2px; }
+.top .page-link { display: inline-block; margin-top: 10px; font-size: 13.5px; }
 /* page nav + page-specific additions */
 .topnav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
 .topnav a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; background: var(--fill); color: var(--quiet); font-size: 13.5px; font-weight: 600; text-decoration: none; }
@@ -793,10 +802,11 @@ footer strong { color: var(--text); font-weight: 600; }
 
   var CONTACT_PRICED = { hubspot: 1, activecampaign: 1, mailchimp: 1 };
 
-  function cheapestContactPriced(vendors) {
+  function cheapestContactPriced(vendors, hub) {
     var best = null;
     vendors.forEach(function (v) {
-      if (CONTACT_PRICED[v.vendorKey] && v.plan && (!best || v.plan.annual < best.plan.annual - 0.005)) best = v;
+      var isContactPriced = CONTACT_PRICED[v.vendorKey] && !(v.vendorKey === 'hubspot' && hub === 'sales');
+      if (isContactPriced && v.plan && (!best || v.plan.annual < best.plan.annual - 0.005)) best = v;
     });
     return best;
   }
@@ -824,14 +834,14 @@ footer strong { color: var(--text); font-weight: 600; }
     });
     allPlans.forEach(function (p) { p.isOverallBest = (bestVendor && p === bestVendor.plan); });
 
-    var contactPricedNow = cheapestContactPriced(vendors);
+    var contactPricedNow = cheapestContactPriced(vendors, hub);
 
     var dblIdx = idx;
     while (dblIdx < CONTACT_TIERS.length - 1 && CONTACT_TIERS[dblIdx] < contacts * 2) dblIdx++;
     var doubledContacts = CONTACT_TIERS[dblIdx];
     var doubledCapped = (idx === CONTACT_TIERS.length - 1);
     var vendorsDouble = buildVendors(seats, doubledContacts, billing, hub);
-    var contactPricedDouble = cheapestContactPriced(vendorsDouble);
+    var contactPricedDouble = cheapestContactPriced(vendorsDouble, hub);
 
     return {
       seats: seats, contactsIdx: idx, contacts: contacts, billing: billing, hub: hub,
