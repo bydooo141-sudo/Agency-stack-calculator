@@ -298,14 +298,29 @@ input[type=range]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 
 footer { margin-top: 40px; font-size: 12.5px; color: var(--quiet); line-height: 1.6; }
 footer p { margin: 0 0 8px; max-width: 80ch; }
 footer strong { color: var(--text); font-weight: 600; }
+
+/* page nav + cross-link */
+.topnav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.topnav a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; background: var(--fill); color: var(--quiet); font-size: 13.5px; font-weight: 600; text-decoration: none; }
+.topnav a:hover { color: var(--text); }
+.topnav a[aria-current="page"] { background: var(--key); color: var(--on-key); }
+.topnav a:focus-visible { outline: 2px solid var(--key); outline-offset: 2px; }
+.page-link { font-weight: 600; text-underline-offset: 2px; }
+.top .page-link { display: inline-block; margin-top: 10px; font-size: 13.5px; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
+  <nav class="topnav" aria-label="Calculators">
+    <a href="/" aria-current="page">Agency Stack Calculator</a>
+    <a href="/crm-seat-calculator">CRM Seat &amp; Contact Calculator</a>
+  </nav>
+
   <header class="top">
     <h1>Agency Marketing Stack Cost Calculator</h1>
     <p class="lede">Tick the tools your agency or business pays for every month to see what your stack really costs — and how much GoHighLevel Starter ($97/mo) or Unlimited ($297/mo) would save you. <span class="quiet">Prices verified December 2026.</span></p>
+    <a class="page-link" href="/crm-seat-calculator">Choosing a CRM by seats and contacts? Open the CRM Seat &amp; Contact Scaling Calculator →</a>
   </header>
 
   <div class="layout">

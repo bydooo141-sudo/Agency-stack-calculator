@@ -2,7 +2,10 @@
 
 A free, single-page web tool that adds up an agency's or small business's monthly marketing SaaS stack (funnels, email/CRM, booking, forms, SMS, courses) and compares it with **GoHighLevel Starter ($97/mo)** and **GoHighLevel Unlimited ($297/mo)** — showing exact monthly and annual savings, break-even, a detailed comparison table, CSV export and FAQ.
 
-- **Live tool:** static site, no build step, no external requests (inline CSS & JS in `index.html`)
+A second page, **CRM Seat & Contact Scaling Cost Calculator** (`/crm-seat-calculator`), compares the cost of five CRM/email platforms (GoHighLevel, HubSpot Marketing Hub / Sales Hub, ActiveCampaign, Pipedrive, Mailchimp) at a chosen seat count and contact list size — base plan, per-seat charges and contact tiers.
+
+- **Live tool:** static site, no build step, no external requests (inline CSS & JS in each HTML file)
+- **Pages:** `/` (Agency Stack Calculator) and `/crm-seat-calculator` (CRM Seat & Contact Calculator) — linked to each other via the top nav
 - **Prices verified:** December 2026
 - **Affiliate links:** GoHighLevel (40% lifetime recurring)
   - `https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11`
@@ -13,10 +16,11 @@ A free, single-page web tool that adds up an agency's or small business's monthl
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | The entire calculator — self-contained HTML, CSS and JavaScript |
-| `vercel.json` | Clean URLs, security headers and cache headers for Vercel |
+| `index.html` | The agency stack calculator — self-contained HTML, CSS and JavaScript |
+| `crm-seat-calculator.html` | CRM Seat & Contact Scaling Cost Calculator (`/crm-seat-calculator`) — self-contained HTML, CSS and JavaScript |
+| `vercel.json` | Clean URLs (`cleanUrls: true`), security headers and cache headers for Vercel |
 | `robots.txt` | Allows all crawlers + sitemap URL |
-| `sitemap.xml` | Single-URL sitemap |
+| `sitemap.xml` | Sitemap with both calculator URLs |
 | `README.md` | This file |
 
 ## What the calculator does
@@ -27,6 +31,14 @@ A free, single-page web tool that adds up an agency's or small business's monthl
 - Outputs: best-fit recommendation, savings vs current stack in $/mo and $/yr, break-even card, bar chart, detailed comparison table, "What GoHighLevel replaces" table and CSV export.
 - Saves the visitor's selections in `localStorage` (device only).
 - SEO: meta/OG tags, `WebApplication` + `FAQPage` JSON-LD, FAQ section, sources with verification date.
+
+## CRM Seat & Contact Scaling Cost Calculator (`/crm-seat-calculator`)
+
+- Inputs: team seats (1–50), contact list size (500–100,000), billing (monthly / annual) and which HubSpot hub to compare (Marketing Hub / Sales Hub).
+- Compares the cheapest fitting plan of **GoHighLevel** (Starter, $97/mo or $970/yr, unlimited contacts & users), **HubSpot Marketing Hub** (Starter $20/seat list with 1,000 contacts then $50/1,000; Professional $800–$890/mo + $45–$50/seat + $250/5,000 contacts; Enterprise $3,600/mo + $75/seat + $100/10,000 contacts) or **HubSpot Sales Hub** (Starter $20, Pro $90 annual / $100 monthly, Enterprise $150 per seat), **ActiveCampaign** (contact-tier price + included seats 1/1/3/5 and extra-seat steps), **Pipedrive** (per seat: $14/$39/$59/$79 annual, $24/$49/$79/$99 monthly, unlimited contacts) and **Mailchimp** (contact tiers: Essentials $13–$385, Standard $20–$800, Premium $350–$1,025; 3 / 5 / unlimited seats).
+- Outputs: lowest-price card, GoHighLevel flat-rate card, "next contact tier" card (cheapest contact-priced plan when the list doubles), bar chart with base/seats/contacts split, detailed breakdown table, "every plan at your size" table and CSV export.
+- All data is in `window.__crmCalc` (`compute`, `buildCsv`, `CONTACT_TIERS`, `GHL_PLANS`, `HUBSPOT`, `AC_PLANS`, `PIPEDRIVE_PLANS`, `MAILCHIMP_PLANS`). ActiveCampaign numbers were pulled from its live USD billing catalog on 2026-12-19; Mailchimp tiers from the pricing page's JSON-LD offers on 2026-12-19; HubSpot, GoHighLevel and Pipedrive from their pricing pages on 2026-12-19.
+- Saves inputs in `localStorage` (`csc_*` keys, device only).
 
 ## Deploy on Vercel
 
