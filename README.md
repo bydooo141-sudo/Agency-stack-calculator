@@ -2,7 +2,7 @@
 
 A free, single-page-per-tool static site that helps agencies and small businesses price their marketing software — and compare it with **GoHighLevel Starter ($97/mo)** and **GoHighLevel Unlimited ($297/mo)**.
 
-Five calculators, all linked from the top navigation of every page:
+Ten calculators, all linked from the 10-link top navigation of every page:
 
 | Page | URL | What it does |
 | --- | --- | --- |
@@ -11,13 +11,18 @@ Five calculators, all linked from the top navigation of every page:
 | Agency Retainer & SaaS Reselling Margin Calculator | `/agency-margin-calculator` | Takes clients, average monthly retainer, delivery/team cost per client and tool setup (separate stack vs GoHighLevel Unlimited $297/mo or Founder SaaS Pro $497/mo) and shows monthly/annual net profit, margin % and the SaaS-mode reselling upside. |
 | Business SMS & A2P Messaging Cost Calculator | `/sms-marketing-calculator` | Takes monthly SMS segments and contacts and compares SimpleTexting, SlickText, EZ Texting, Twilio (per-segment + carrier fees + A2P 10DLC) and GoHighLevel ($97 base + LC Phone pass-through usage). |
 | Sales Funnel & Landing Page Builder Cost Calculator | `/funnel-builder-cost` | Takes funnels/pages, team seats, contacts and an email/CRM add-on and compares ClickFunnels, Leadpages, Unbounce, Kartra and GoHighLevel ($97 Starter / $297 Unlimited). |
+| Agency Scheduling Tool Cost Calculator | `/calendly-vs-acuity` | Takes team seats (hosts), GoHighLevel client sub-accounts, round-robin/team scheduling needs and billing and compares Calendly (Standard, Standard Plus, Teams, Teams Plus), Acuity Scheduling (Starter / Standard / Premium by calendars), SavvyCal (Basic, Premium) and GoHighLevel ($97 Starter / $297 Unlimited). |
+| Client Intake Form & Survey Tool Cost Calculator | `/form-builder-cost` | Takes monthly responses, team seats, branding removal and GoHighLevel sub-accounts and compares Typeform, Jotform, Tally, Paperform and GoHighLevel ($97 / $297). |
+| Agency & Client Community Platform Cost Calculator | `/community-platform-cost` | Takes community members, admins, monthly member payments (revenue for platform fees) and GoHighLevel sub-accounts and compares Skool, Circle, Mighty Networks, Kajabi and GoHighLevel — subscription plus revenue-share fees. |
+| Local Business Review & Reputation Software Cost Calculator | `/reputation-software-cost` | Takes client locations (with editable estimates for quote-only vendors) and compares Birdeye (reported estimate), Podium (Core / Pro + $5/location 10DLC + editable extra-location estimate), NiceJob (per location) and GoHighLevel (Starter 3 sub-accounts / Unlimited). |
+| Website Live Chat & AI Receptionist Cost Calculator | `/agency-ai-chatbot-cost` | Takes monthly conversations, AI-handled share, team seats and billing and compares Intercom (Essential / Advanced / Expert + Fin per outcome), ManyChat (no website widget — social DMs only), Zendesk Suite Team / Professional (+ automated resolutions), Tidio (Lyro AI conversation tiers) and GoHighLevel Conversation AI (pay-per-use or AI Employee $50 / $97). |
 
 - **Live tool:** static site, no build step, no external requests (inline CSS & JS in each HTML file)
 - **Prices verified:** December 2026
 - **Affiliate links:** GoHighLevel (40% lifetime recurring)
   - `https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11`
   - `https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11`
-  - All HighLevel links carry `rel="sponsored noopener"`.
+  - All HighLevel affiliate links carry `rel="sponsored noopener"`.
 
 ## Files
 
@@ -28,12 +33,17 @@ Five calculators, all linked from the top navigation of every page:
 | `agency-margin-calculator.html` | Agency Retainer & SaaS Reselling Margin Calculator (`/agency-margin-calculator`) |
 | `sms-marketing-calculator.html` | Business SMS & A2P Messaging Cost Calculator (`/sms-marketing-calculator`) |
 | `funnel-builder-cost.html` | Sales Funnel & Landing Page Builder Cost Calculator (`/funnel-builder-cost`) |
-| `vercel.json` | Clean URLs (`cleanUrls: true`), security headers and cache headers for Vercel |
+| `calendly-vs-acuity.html` | Agency Scheduling Tool Cost Calculator (`/calendly-vs-acuity`) |
+| `form-builder-cost.html` | Client Intake Form & Survey Tool Cost Calculator (`/form-builder-cost`) |
+| `community-platform-cost.html` | Agency & Client Community Platform Cost Calculator (`/community-platform-cost`) |
+| `reputation-software-cost.html` | Local Business Review & Reputation Software Cost Calculator (`/reputation-software-cost`) |
+| `agency-ai-chatbot-cost.html` | Website Live Chat & AI Receptionist Cost Calculator (`/agency-ai-chatbot-cost`) |
+| `vercel.json` | Clean URLs (`cleanUrls: true`), security headers and cache headers for Vercel (all 10 routes) |
 | `robots.txt` | Allows all crawlers + sitemap URL |
-| `sitemap.xml` | Sitemap with all five calculator URLs (`lastmod 2026-12-19`) |
+| `sitemap.xml` | Sitemap with all ten calculator URLs (`lastmod 2026-12-19`) |
 | `README.md` | This file |
 
-All pages share the same CSS design system (light/dark via `prefers-color-scheme`, responsive 1120px layout, sticky input card), the same 5-link top navigation, `WebApplication` + `FAQPage` JSON-LD, a FAQ section, sources list and CSV export (`Blob` + `URL.createObjectURL`).
+All pages share the same CSS design system (light/dark via `prefers-color-scheme`, responsive 1120px layout, sticky input card), the same 10-link wrap-around top navigation, `WebApplication` + `FAQPage` JSON-LD, a FAQ section, sources list and CSV export (`Blob` + `URL.createObjectURL`).
 
 ## What the calculators do
 
@@ -82,7 +92,65 @@ All pages share the same CSS design system (light/dark via `prefers-color-scheme
 - Outputs: lowest cost card, GoHighLevel Starter card, cheapest page-only builder + add-on card, bar chart, detailed breakdown table, "every plan at your size" table and CSV export.
 - Data in `window.__funnelCalc` (`compute`, `buildCsv`, `CONTACT_TIERS`, `CF_PLANS`, `LP_PLANS`, `UN_PLANS`, `KARTRA_PLANS`, `GHL_PLANS`).
 
-All pages save the visitor's inputs in `localStorage` on their own device (`amc_*`, `smc_*`, `fbc_*`, `csc_*` keys).
+### Agency Scheduling Tool Cost Calculator (`/calendly-vs-acuity`)
+
+- Inputs: team seats (1–50), GoHighLevel client sub-accounts (0–50), a "team scheduling (round-robin & routing)" toggle (default on) and billing (monthly / annual).
+- **Calendly** (per seat): Free (1 event type); Standard $12 / $10 annual; Standard Plus $24 / $18 (adds Notetaker & Callie AI); Teams $20 / $16 (round-robin, routing, Salesforce); Teams Plus $32 / $24. Annual Teams / Teams Plus are tiered beyond 30 seats ($14.50 / $22.50 for seats 31–50). Enterprise from $15,000/yr, 50-seat minimum.
+- **Acuity Scheduling** (flat per account by calendars): Starter $20 / $16 annual (1 calendar); Standard $34 / $27 (up to 6); Premium $69 / $55 (up to 36, AI Booking Assistant, HIPAA BAA, hide branding, API/CSS). No free plan — 7-day trial.
+- **SavvyCal** (per user): Basic $12 / $10 annual ($120/user/yr); Premium $20 / $17 annual ($200/user/yr, ≈ $16.67/mo) — custom domain, remove branding, delegated access, Stripe payments.
+- **GoHighLevel**: Starter $97/mo ($970/yr, 3 sub-accounts) and Unlimited $297/mo ($2,970/yr, unlimited sub-accounts) — booking calendars, round-robin, CRM, email & SMS included; unlimited users.
+- Outputs: lowest cost card, GoHighLevel flat-rate card, cheapest dedicated scheduler card, bar chart, detailed comparison table, "every plan at your size" table and CSV export.
+- Default (3 seats, team scheduling on, monthly): Acuity Standard **$34/mo ($408/yr)**; SavvyCal Basic **$36**; Calendly Teams **$60**; GoHighLevel Starter **$97**. Annual (3 seats): Acuity Standard $27/mo ($324/yr); SavvyCal Basic $30 ($360/yr); Calendly Teams $48 ($576/yr); GoHighLevel Starter $80.83 ($970/yr).
+- Data in `window.__schedCalc` (`compute`, `buildCsv`, `dynSentence`, `CALENDLY_PLANS`, `ACUITY_PLANS`, `SAVVYCAL_PLANS`, `GHL_PLANS`).
+
+### Client Intake Form & Survey Tool Cost Calculator (`/form-builder-cost`)
+
+- Inputs: monthly responses (tier slider 30 → 50,000; default 500), team seats (1–25; default 3), "remove vendor branding" toggle (default on), GoHighLevel client sub-accounts (default 1) and billing (monthly / annual).
+- **Typeform** (responses/mo, seats): Free 10 / 1; Basic $39 / $28 annual (100 responses, 1 user); Plus $79 / $56 (1,000, 3 users); Business $129 / $91 (10,000, 5 users); Growth Flow $379 / $266 (10,000, 5 users + contacts & automations). Talent ($169/$119, HR) not modeled. Enterprise quote.
+- **Jotform** (submissions/mo, 1 user on every self-serve plan): Starter free (100, 5 forms); Bronze $39 / $34 annual ($408/yr; 1,000, 25 forms); Silver $49 / $39 ($468/yr; 2,500, 50 forms); Gold $129 / $99 ($1,188/yr; 10,000, 100 forms, HIPAA). Team seats need Jotform Enterprise (quote).
+- **Tally**: Free (unlimited forms & submissions within fair use, 1 user, Tally badge); Pro $29 / $290/yr ($24.17/mo; unlimited team members, remove branding, custom domains, partial submissions, custom CSS); Business $89 / $890/yr ($74.17/mo; data retention, email verification).
+- **Paperform** (Platform pricing since Sept 2026; unlimited seats on every plan): Free (30 submissions/mo, badge); Pro $59 / $49 annual ($588/yr; unlimited submissions fair use, remove branding, custom HTML/CSS, custom domain +$20/mo); Business $149 / $124 ($1,488/yr; 10 workspaces, roles, 1 custom domain, SSO). Essentials is no longer sold.
+- **GoHighLevel**: Starter $97/mo ($970/yr, 3 sub-accounts) and Unlimited $297/mo ($2,970/yr) — unlimited forms, surveys, responses, contacts and users.
+- Outputs: lowest cost card, GoHighLevel flat-rate card, cheapest dedicated form builder card, bar chart, detailed comparison table (with "not available at your size"), "every plan at your size" table and CSV export.
+- Default (500 responses, 3 seats, branding removal on, monthly): Tally Pro **$29/mo ($348/yr)**; Paperform Pro $59; Typeform Plus $79; GoHighLevel Starter $97; Jotform self-serve not available for 3 seats (1 user max). Annual: Tally Pro $24.17/mo ($290/yr); Paperform Pro $49 ($588/yr); Typeform Plus $56 ($672/yr); GoHighLevel Starter $80.83 ($970/yr).
+- Data in `window.__formCalc` (`compute`, `buildCsv`, `RESPONSE_TIERS`, `TYPEFORM_PLANS`, `JOTFORM_PLANS`, `TALLY_PLANS`, `PAPERFORM_PLANS`, `GHL_PLANS`).
+
+### Agency & Client Community Platform Cost Calculator (`/community-platform-cost`)
+
+- Inputs: community members (tier slider 250 → 100,000; default 1,000), team seats / admins (1–25; default 3), monthly member payments collected (default $2,000 — drives revenue-share fees), GoHighLevel client sub-accounts (default 1) and billing (monthly / annual).
+- **Skool**: Hobby $9/mo ($90/yr) + 10% fee; Pro $99/mo ($990/yr) + 2.9% fee (3.9% above $900 payments). Unlimited members, courses, videos, live calls; 14-day trial.
+- **Circle** (annual-billing prices per month; monthly billing not published): Professional $89 (2% transaction fee, 3 admins, 2,500 AI credits); Business $199 (1% fee, 5 admins, workflows, remove branding); Scale $419 (1% fee, 10 admins, AI inbox/workflows, SSO). Extra admins $10/mo each.
+- **Mighty Networks**: Starter $79 annual ($950/yr) or $95 monthly + 2% fee; Momentum $209 annual ($2,510/yr) or $251 monthly + 1% fee; Path to Pro $419 annual ($5,030/yr) or $503 monthly + 1% fee. Unlimited members & spaces; Mighty Pro custom.
+- **Kajabi** (0% revenue share): Basic $179/mo or $143 annual ($1,716/yr; 2,500 contacts, 1 admin); Growth $249/mo or $199 annual ($2,388/yr; 25,000 contacts, 10 admins); Pro $499/mo or $399 annual ($4,788/yr; 100,000 contacts, 25 admins). Parked $29/mo not modeled.
+- **GoHighLevel** (0% platform fee): Starter $97/mo ($970/yr, 3 sub-accounts) and Unlimited $297/mo ($2,970/yr, unlimited sub-accounts).
+- Outputs: lowest total card, GoHighLevel flat-rate card, cheapest dedicated community platform card, bar chart, detailed comparison table (subscription + platform fee + extra admins), "every plan at your size" table and CSV export.
+- Default (1,000 members, 3 admins, $2,000/mo revenue, monthly): GoHighLevel Starter **$97/mo ($1,164/yr)**; Circle Professional $129 ($89 + $40 fee); Mighty Starter $135 ($95 + $40); Skool Pro $157 ($99 + $58); Kajabi Growth $249 (3 admins need Growth's 10 admin users). Annual: GoHighLevel Starter $80.83/mo ($970/yr); Mighty Starter $119.17; Circle Professional $129; Skool Pro $140.50; Kajabi Growth $199.
+- Data in `window.__communityCalc` (`compute`, `buildCsv`, `MEMBER_TIERS`, `SKOOL_PLANS`, `CIRCLE_PLANS`, `MIGHTY_PLANS`, `KAJABI_PLANS`, `GHL_PLANS`).
+
+### Local Business Review & Reputation Software Cost Calculator (`/reputation-software-cost`)
+
+- Inputs: client locations (1–100; default 5), editable **Birdeye per-location estimate** (default $299 — third-party reported Starter estimate, quote-only) and **Podium extra-location estimate** (default $50 — third-party reported, editable), plus a GoHighLevel-only billing switch (monthly / annual).
+- **Birdeye** (quote-only; reported estimates, per location/mo on annual contract): Starter $299 (editable), Growth $349, Dominate $449. 4+ locations → custom volume quote; 12-month contract; 8% innovation fee at renewal reported.
+- **Podium**: Core $399/mo, Pro $599/mo; + $5/mo 10DLC carrier fee per US location (published) + editable extra-location estimate for each location after the first. Signature is custom. Published extras (phone seats $30/$25 per user, extra numbers $5, $500/location network optimization fee for Phones, $15/mo high-volume messaging on Core) are noted, not modeled.
+- **NiceJob**: Starter $95/mo and Pro $135/mo per location, billed monthly, no contract, 14-day trial; each location with its own Google Business Profile needs its own subscription; standard per-location pricing up to 4 locations, 5+ locations volume quote (calculator keeps list price as a ceiling).
+- **GoHighLevel**: Starter $97/mo ($970/yr, 3 sub-accounts) and Unlimited $297/mo ($2,970/yr, unlimited sub-accounts) — Online Reputation Management, Reviews AI* (usage-based), chat, CRM, email & SMS included.
+- Outputs: lowest cost card, GoHighLevel flat-rate card, cheapest dedicated reputation tool card (estimate tags), bar chart, detailed comparison table with cost per location, "every plan at your locations" table and CSV export.
+- Default (5 locations, monthly GoHighLevel billing): GoHighLevel Unlimited **$297/mo ($3,564/yr · $59.40/location)**; NiceJob Starter $475/mo ($5,700/yr); Podium Core ≈ $624/mo ($399 + 4 × $50 estimate + 5 × $5 10DLC); Birdeye Starter ≈ $1,495/mo (5 × $299 estimate). 1 location: NiceJob Starter $95/mo vs GoHighLevel Starter $97/mo.
+- Data in `window.__reputationCalc` (`compute`, `buildCsv`, `BIRDEYE_PLANS`, `PODIUM_PLANS`, `NICEJOB_PLANS`, `GHL_PLANS`).
+
+### Website Live Chat & AI Receptionist Cost Calculator (`/agency-ai-chatbot-cost`)
+
+- Inputs: monthly conversations (tier slider 50 → 5,000; default 500), share of conversations handled by AI (0–100%, default 50%), team seats (1–25; default 3), GoHighLevel client sub-accounts (default 1) and billing (monthly / annual).
+- **Intercom** (per seat + Fin $0.99 per outcome): Essential $29 / $19 annual; Advanced $99 / $85 (20 free Lite seats); Expert $139 / $132 (50 free Lite seats). Fin Voice $1.99 per voice outcome (not modeled).
+- **ManyChat** (no native website chat widget — social DMs and WhatsApp only; Active Contacts per month): Pro $39 / $29 annual ($348/yr; 2,500 contacts, 3 users, 3 channels, AI included); Business $99 / $69 ($828/yr; 7,500 contacts, 5 users); Advanced $199 / $139 ($1,668/yr; 25,000 contacts). Overage $0.05 / $0.025 / $0.004 per extra contact monthly.
+- **Zendesk**: Suite Team $69 monthly / $55 annual per agent (live chat, messaging, telephony, AI agents; 5 automated resolutions per agent included); Suite Professional $149 / $115 (10 included). Extra automated resolutions $1.50 committed / $2.00 pay-as-you-go. Support Team ($19/$25) has no live chat; Copilot $50/agent add-on not modeled.
+- **Tidio** (With Lyro AI; one shared conversation quota; up to 10 seats): Starter 50 conversations $39/mo ($390/yr); Growth 100 $75 ($750/yr), 200 $140 ($1,400/yr), 300 $210 ($2,100/yr), 500 $350 ($3,500/yr), 750 $525 ($5,250/yr), 1,000 $700 ($7,000/yr). Plus from $300/mo + usage is quote-only.
+- **GoHighLevel**: Starter $97/mo ($970/yr, 3 sub-accounts) / Unlimited $297/mo ($2,970/yr) + Conversation AI — the cheaper of pay-per-use (HighLevel's example ≈ $0.375 per conversation), AI Employee Growth $50/mo (1,000 responses) or AI Employee Unlimited $97/mo (fair use). Voice AI is not modeled (AI Employee Growth includes 100 Voice AI minutes; pay-per-use Voice Engine $0.045/min + TTS from $0.015/min + tokens + phone charges).
+- Outputs: lowest total card, GoHighLevel plan + Conversation AI card, cheapest dedicated chat tool card (ManyChat flagged "no website widget"), bar chart, detailed comparison table, "every plan at your volume" table and CSV export.
+- Default (500 conversations, 50% AI = 250 AI chats, 3 seats, monthly): ManyChat Pro **$39/mo ($468/yr; social DMs only)**; GoHighLevel Starter + AI Employee Growth $147/mo ($97 + $50; annual $130.83/mo); Intercom Essential $334.50/mo ($87 seats + $247.50 Fin outcomes; annual $304.50/mo); Tidio Growth 500 $350/mo (annual $291.67/mo); Zendesk Suite Team $559.50/mo ($207 seats + $352.50 extra resolutions at $1.50; annual $517.50/mo).
+- Data in `window.__chatCalc` (`compute`, `buildCsv`, `CONV_TIERS`, `INTERCOM_PLANS`, `MANYCHAT_PLANS`, `ZENDESK_PLANS`, `TIDIO_PLANS`, `GHL_PLANS`).
+
+All pages save the visitor's inputs in `localStorage` on their own device (`amc_*`, `smc_*`, `fbc_*`, `csc_*`, `stc_*`, `fbc2_*`, `cpc_*`, `rsc_*`, `acc_*` keys).
 
 ## Deploy on Vercel
 
@@ -93,10 +161,10 @@ All pages save the visitor's inputs in `localStorage` on their own device (`amc_
 
 ## Verify the math
 
-The calculation logic is exposed on `window.__agencyCalc`, `window.__crmCalc`, `window.__marginCalc`, `window.__smsCalc` and `window.__funnelCalc`. It was checked with `quickjs` (Python `quickjs` module, with a small `Intl.NumberFormat` polyfill). Highlights:
+The calculation logic is exposed on `window.__schedCalc`, `window.__formCalc`, `window.__communityCalc`, `window.__reputationCalc` and `window.__chatCalc` (in addition to the five original hooks). Every calculator was checked with `quickjs` (Python `quickjs` module, with a small `Intl.NumberFormat` polyfill) across default, annual-billing, seat, volume and sub-account boundary cases, and each page's script was run against a minimal DOM stub to exercise `init()` and `render()`. Highlights:
 
-- Stack calculator: default stack $97 + $59 + $12 + $39 + $49 + $89 = **$345/mo** → Starter saves **$248/mo ($2,976/yr)**, Unlimited saves **$48/mo ($576/yr)**; 4+ client accounts make Unlimited the best fit.
-- CRM calculator: default (3 seats, 5,000 contacts) — lowest price and per-plan breakdowns verified for GoHighLevel, HubSpot, ActiveCampaign, Pipedrive and Mailchimp.
-- Margin calculator (defaults: 10 clients × $1,500 retainer, $600 delivery/client, $85/client stack, $97 resale): separate stack tool cost $850/mo → net **$8,150/mo**; Unlimited $297/mo → net **$8,703/mo** (58.0% margin); Founder SaaS Pro $497/mo + $970/mo software resale → net **$9,473/mo** (59.3%). SaaS reselling upside vs Unlimited = $970 − $200 = **$770/mo** (break-even resale $20/client); annual billing → Unlimited $247.50/mo, Founder $414.17/mo, upside **$803.33/mo**.
-- SMS calculator (defaults: 3,000 segments, 5,000 contacts, local number, monthly, blended carrier $0.0043, low-volume A2P $1.50): SimpleTexting **$126.50**, SlickText **$151.60** (3,500 credits), EZ Texting **$200.00** (Scale $125 + 2,500 extra credits × $0.03), Twilio **$40.45** (+ one-time $19.50 A2P), GoHighLevel **$134.96** ($97 + $35.31 LC Phone + $2.65 number/A2P). Annual: SimpleTexting $104.70, SlickText $130.10, EZ Texting $175.00, GoHighLevel $118.79.
-- Funnel builder calculator (defaults: 10 pages, 3 seats, 5,000 contacts, $59 add-on, monthly): GoHighLevel Starter **$97** (lowest); Leadpages Pro **$128** ($29 + 2 extra seats × $20 + $59); ClickFunnels Scale **$197** (Launch caps at 2 team members); Unbounce Experiment **$208** ($149 + $59); Kartra Growth **$229**; GoHighLevel Unlimited **$297**. Annual: GoHighLevel Starter $80.83, Unlimited $247.50, ClickFunnels Scale $164.17, Leadpages Pro $122, Unbounce Experiment $171, Kartra Growth $189.
+- Scheduling: default (3 seats, team on, monthly) → Acuity Standard **$34/mo**; SavvyCal Basic $36; Calendly Teams $60; GoHighLevel Starter $97. Annual → $27 / $30 / $48 / $80.83. 1 seat, team off, monthly → Calendly Standard and SavvyCal Basic tie at **$12/mo**; Acuity Starter $20. 40 seats, annual → Calendly Teams $625/mo ($7,500/yr, tiered); Acuity Enterprise (quote) above 36 calendars; GoHighLevel Starter $80.83 is lowest.
+- Form builder: default (500 responses, 3 seats, branding removal on, monthly) → Tally Pro **$29/mo**; Paperform Pro $59; Typeform Plus $79; GoHighLevel Starter $97; Jotform self-serve unavailable (1 user max). Annual → Tally Pro $24.17/mo ($290/yr); Paperform Pro $49; Typeform Plus $56; GoHighLevel Starter $80.83. 1 seat, branding off, 30 responses → Jotform Starter / Tally Free / Paperform Free tie at **$0**.
+- Community: default (1,000 members, 3 admins, $2,000/mo revenue, monthly) → GoHighLevel Starter **$97/mo**; Circle Professional $129 ($89 + $40 fee); Mighty Starter $135 ($95 + $40); Skool Pro $157 ($99 + $58); Kajabi Growth $249 (3 admins). Annual → GoHighLevel Starter $80.83; Mighty Starter $119.17; Circle $129; Skool Pro $140.50; Kajabi Growth $199. 250 members, 1 admin, $0 revenue → Skool Hobby **$9/mo**.
+- Reputation: default (5 locations) → GoHighLevel Unlimited **$297/mo ($3,564/yr)**; NiceJob Starter $475; Podium Core $624 (estimate); Birdeye Starter $1,495 (estimate). 1 location → NiceJob Starter **$95/mo** vs GoHighLevel Starter $97. 10 locations → GoHighLevel Unlimited $297 vs NiceJob $950, Podium ~$899, Birdeye ~$2,990.
+- AI chat: default (500 conversations, 50% AI = 250 chats, 3 seats, monthly) → ManyChat Pro **$39/mo** (no website widget); GoHighLevel Starter + AI Employee Growth $147 ($97 + $50); Intercom Essential $334.50 ($87 + $247.50); Tidio Growth 500 $350; Zendesk Suite Team $559.50 ($207 + $352.50). Annual → ManyChat $29/mo; GoHighLevel $130.83/mo; Tidio $291.67/mo; Intercom $304.50/mo; Zendesk $517.50/mo. 5,000 conversations at 100% AI → GoHighLevel Starter $194/mo ($97 + AI Employee Unlimited $97).

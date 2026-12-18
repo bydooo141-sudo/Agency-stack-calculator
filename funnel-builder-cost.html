@@ -301,11 +301,15 @@ footer { margin-top: 40px; font-size: 12.5px; color: var(--quiet); line-height: 
 footer p { margin: 0 0 8px; max-width: 80ch; }
 footer strong { color: var(--text); font-weight: 600; }
 /* page nav + page-specific additions */
-.topnav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
-.topnav a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; background: var(--fill); color: var(--quiet); font-size: 13.5px; font-weight: 600; text-decoration: none; }
+.topnav { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 0 0 18px; }
+.topnav a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 13px; border-radius: 999px; background: var(--fill); color: var(--quiet); font-size: 13px; font-weight: 600; text-decoration: none; }
 .topnav a:hover { color: var(--text); }
 .topnav a[aria-current="page"] { background: var(--key); color: var(--on-key); }
 .topnav a:focus-visible { outline: 2px solid var(--key); outline-offset: 2px; }
+@media (max-width: 560px) {
+  .topnav { gap: 6px; margin-bottom: 16px; }
+  .topnav a { min-height: 36px; padding: 0 11px; font-size: 12.5px; }
+}
 .ticks { display: flex; justify-content: space-between; margin: -4px 2px 0; font-size: 11px; color: var(--faint); line-height: 1; }
 .bar-sub { font-size: 12.5px; color: var(--quiet); margin-top: -2px; line-height: 1.4; }
 .page-link { font-weight: 600; text-underline-offset: 2px; }
@@ -318,10 +322,15 @@ footer strong { color: var(--text); font-weight: 600; }
 
   <nav class="topnav" aria-label="Calculators">
     <a href="/">Agency Stack Calculator</a>
-    <a href="/crm-seat-calculator">CRM Seat &amp; Contact Calculator</a>
+    <a href="/crm-seat-calculator">CRM Seat Calculator</a>
     <a href="/agency-margin-calculator">Agency Margin Calculator</a>
     <a href="/sms-marketing-calculator">SMS Marketing Calculator</a>
-    <a href="/funnel-builder-cost" aria-current="page">Funnel Builder Cost Calculator</a>
+    <a href="/funnel-builder-cost" aria-current="page">Funnel Builder Calculator</a>
+    <a href="/calendly-vs-acuity">Scheduling Tool Calculator</a>
+    <a href="/form-builder-cost">Form Builder Calculator</a>
+    <a href="/community-platform-cost">Community Platform Calculator</a>
+    <a href="/reputation-software-cost">Reputation Software Calculator</a>
+    <a href="/agency-ai-chatbot-cost">AI Chatbot Calculator</a>
   </nav>
 
   <header class="top">
