@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agency Marketing Stack Cost Calculator — GoHighLevel Savings</title>
+<meta name="description" content="Free calculator: add up your agency's monthly SaaS stack (funnels, email/CRM, booking, forms, SMS, courses) and compare it with GoHighLevel Starter ($97/mo) and Unlimited ($297/mo). Exact monthly and annual savings, break-even, CSV export.">
+<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agency Marketing Stack Cost Calculator vs GoHighLevel">
+<meta property="og:description" content="Add up your funnel, email, CRM, booking, forms, SMS and course tools — see exact monthly and annual savings vs GoHighLevel Starter ($97/mo) and Unlimited ($297/mo). Prices verified December 2026.">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23111214'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23fff' font-family='Arial,sans-serif' font-weight='700'%3E%24%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Agency Marketing Stack Cost Calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Compare the monthly and annual cost of an agency or small-business marketing SaaS stack (funnels, email/CRM, booking, forms, SMS, courses) with GoHighLevel Starter ($97/mo) and Unlimited ($297/mo)."},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is GoHighLevel and what does it replace?","acceptedAnswer":{"@type":"Answer","text":"GoHighLevel (also branded HighLevel) is an all-in-one marketing and CRM platform for agencies and local businesses. One subscription includes a website and funnel builder, email and SMS marketing, CRM and pipelines, booking calendars, forms and surveys, workflow automation, courses and communities, reputation management and more — the jobs that teams usually pay ClickFunnels, ActiveCampaign, Calendly, Typeform, SimpleTexting and a course platform separately to do."}},{"@type":"Question","name":"How much does GoHighLevel cost?","acceptedAnswer":{"@type":"Answer","text":"As of December 2026, HighLevel lists three plans: Starter at $97/mo or $970/yr (3 sub-accounts), Unlimited at $297/mo or $2,970/yr (unlimited sub-accounts, API access, usage rebilling at cost) and a $497/mo tier for SaaS mode and rebilling with markup. Every plan includes unlimited contacts and users and starts with a 14-day free trial. SMS, calls, email sends and AI usage are billed separately as usage."}},{"@type":"Question","name":"Is GoHighLevel cheaper than keeping a separate stack?","acceptedAnswer":{"@type":"Answer","text":"It depends on what your stack costs. The calculator compares your exact stack with GoHighLevel Starter ($97/mo) and Unlimited ($297/mo). If your tools total $345/mo (the default example: ClickFunnels Launch $97, ActiveCampaign Plus $59, Calendly Standard $12, Typeform Basic $39, SimpleTexting 1,000 credits $49 and Circle Professional $89), Starter saves about $248/mo ($2,976/yr) at list prices. If your stack costs less than $97/mo, keeping it is cheaper on price alone."}},{"@type":"Question","name":"Should I pick GoHighLevel Starter or Unlimited?","acceptedAnswer":{"@type":"Answer","text":"Starter ($97/mo) includes all core features and up to 3 sub-accounts — enough for a single business or a new agency. Unlimited ($297/mo) adds unlimited sub-accounts, API access, usage rebilling at cost and the branded desktop app. Pick Unlimited if you manage more than 3 client accounts or need the API; otherwise Starter's break-even is the lower one at $97/mo."}},{"@type":"Question","name":"What is a sub-account?","acceptedAnswer":{"@type":"Answer","text":"A sub-account (also called a client account or location) is where one business's contacts, funnels, calendars and workflows live. Your agency account sits above them and you switch between them from one login. Starter includes 3 sub-accounts; Unlimited includes unlimited sub-accounts."}},{"@type":"Question","name":"Are SMS, email, calls and AI included in the price?","acceptedAnswer":{"@type":"Answer","text":"No. Every HighLevel plan has usage-based charges for the phone system (phone numbers, calls, SMS/MMS, billed at Twilio rates), email (LC Email is $0.675 per 1,000 emails) and AI features such as Conversation AI and Voice AI. Your existing tools have similar usage costs — SimpleTexting charges per SMS credit and ClickFunnels charges $0.675 per 1,000 emails — so compare usage separately from subscription prices."}},{"@type":"Question","name":"Can I resell GoHighLevel to clients or pass usage costs on?","acceptedAnswer":{"@type":"Answer","text":"On Unlimited ($297/mo) you can rebill phone and email usage to each client at cost. Rebilling with a markup, and SaaS mode for reselling HighLevel as your own software, require the $497/mo tier according to HighLevel's official pricing guide (December 2026)."}},{"@type":"Question","name":"Does GoHighLevel have a free trial?","acceptedAnswer":{"@type":"Answer","text":"Yes. HighLevel's pricing page advertises a 14-day free trial on each plan, with no long-term contract."}},{"@type":"Question","name":"How were the prices in this calculator verified?","acceptedAnswer":{"@type":"Answer","text":"All prices are USD list prices checked in December 2026 against each provider's official pricing page, linked in the sources below. They exclude taxes, annual discounts on competitor tools and optional add-ons. Vendors change pricing without notice — confirm the current price on the official page before you switch."}}]}]}
+</script>
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+:root {
+  --ground: #F6F7F9;
+  --card: #FFFFFF;
+  --fill: #F3F4F6;
+  --track: #E9EBEF;
+  --text: #111214;
+  --quiet: #666B73;
+  --faint: #9AA0A8;
+  --bar: #868D96;
+  --key: #000000;
+  --on-key: #FFFFFF;
+  --good: #166534;
+  --good-bg: #E7F4EC;
+  --warn: #8A5A00;
+  --warn-bg: #FBF0D9;
+  --warn-bar: #D08A16;
+  --bad: #B42318;
+  --r: 20px;
+  --r-sm: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #101114;
+    --card: #1B1D22;
+    --fill: rgb(255 255 255 / .07);
+    --track: rgb(255 255 255 / .14);
+    --text: #F4F5F7;
+    --quiet: #B6BAC4;
+    --faint: #7E8490;
+    --bar: #8F97A5;
+    --key: #F4F5F7;
+    --on-key: #111214;
+    --good: #7EE2A8;
+    --good-bg: rgb(60 200 120 / .16);
+    --warn: #F2C368;
+    --warn-bg: rgb(240 180 60 / .16);
+    --warn-bar: #E0A93F;
+    --bad: #FF8A7A;
+  }
+}
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--text);
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+}
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+h1, h2, h3 { text-wrap: balance; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 24px 16px calc(56px + env(safe-area-inset-bottom)); }
+.top { padding: 8px 4px 20px; }
+h1 { font-size: clamp(24px, 4.6vw, 34px); line-height: 1.14; letter-spacing: -0.02em; margin: 0 0 10px; }
+.lede { margin: 0; max-width: 64ch; color: var(--quiet); font-size: 15px; line-height: 1.55; }
+.quiet { color: var(--quiet); }
+.small { font-size: 12.5px; }
+.hint { margin: 12px 0 0; font-size: 12.5px; color: var(--quiet); line-height: 1.5; }
+
+.layout { display: grid; gap: 16px; }
+.results { display: grid; gap: 16px; min-width: 0; }
+@media (min-width: 1020px) {
+  .layout { grid-template-columns: 340px minmax(0, 1fr); align-items: start; gap: 20px; }
+  .inputs { position: sticky; top: 20px; }
+}
+.card { background: var(--card); border-radius: var(--r); padding: 16px; min-width: 0; }
+@media (min-width: 640px) { .card { padding: 20px; } }
+.card-title { font-size: 15px; font-weight: 700; margin: 0; letter-spacing: -0.01em; }
+.card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.card-head .card-title { flex: 1 1 auto; }
+
+/* inputs */
+.inputs .card-title { margin-bottom: 2px; }
+.total-pill { font-size: 13px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+.total-pill strong { color: var(--text); font-size: 16px; }
+.field { padding: 10px 0 2px; }
+.field-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 0; }
+.field-head label, .field-head .label { font-size: 14px; font-weight: 600; }
+.num-wrap {
+  display: inline-flex; align-items: center; gap: 2px;
+  background: var(--fill); border-radius: var(--r-sm); padding: 0 10px; height: 44px; flex: 0 0 auto;
+}
+.num-wrap:focus-within { box-shadow: inset 0 0 0 2px var(--key); }
+.num-wrap .aff, .num-wrap .suffix { color: var(--quiet); font-size: 13.5px; }
+.num-wrap input {
+  width: 74px; border: 0; background: transparent; color: var(--text);
+  font: inherit; font-size: 16px; font-weight: 600; text-align: right; height: 42px; padding: 0; outline: none;
+  -moz-appearance: textfield; appearance: textfield;
+}
+.num-wrap input::-webkit-outer-spin-button,
+.num-wrap input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.num-wrap.mini { padding: 0 8px; }
+.num-wrap.mini input { width: 52px; font-size: 14px; }
+.num-wrap.mini .suffix, .num-wrap.mini .aff { font-size: 12.5px; }
+input[type=range] {
+  -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 44px; margin: 0;
+  background: transparent; cursor: pointer; touch-action: pan-y;
+}
+input[type=range]:focus { outline: none; }
+input[type=range]::-webkit-slider-runnable-track {
+  height: 6px; border-radius: 999px;
+  background: linear-gradient(90deg, var(--key) 0%, var(--key) var(--p, 0%), var(--track) var(--p, 0%), var(--track) 100%);
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none; width: 24px; height: 24px; margin-top: -9px;
+  border-radius: 50%; background: var(--card); border: 2px solid var(--key);
+  box-shadow: 0 1px 4px rgb(0 0 0 / .18);
+}
+input[type=range]:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 3px var(--card), 0 0 0 5px var(--key); }
+input[type=range]::-moz-range-track { height: 6px; border-radius: 999px; background: var(--track); }
+input[type=range]::-moz-range-progress { height: 6px; border-radius: 999px; background: var(--key); }
+input[type=range]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: var(--card); border: 2px solid var(--key); }
+.seg { display: flex; gap: 4px; background: var(--fill); border-radius: 999px; padding: 4px; margin-top: 6px; }
+.seg-btn {
+  flex: 1 1 0; min-height: 44px; border: 0; border-radius: 999px; background: transparent;
+  color: var(--quiet); font-size: 13px; font-weight: 600; line-height: 1.2; padding: 4px 8px; cursor: pointer;
+  transition: transform 120ms ease-out, background-color 160ms ease-out, color 160ms ease-out;
+}
+.seg-btn:active { transform: scale(.97); }
+.seg-btn.is-on { background: var(--key); color: var(--on-key); }
+
+/* tool rows */
+.tools { margin-top: 2px; }
+.tool { padding: 12px 0; border-top: 1px solid var(--track); }
+.tool:first-child { border-top: 0; padding-top: 2px; }
+.tool-head { display: flex; align-items: center; gap: 10px; }
+.tool-head .cat { flex: 1 1 auto; font-size: 14px; font-weight: 600; cursor: pointer; }
+.chk {
+  width: 22px; height: 22px; flex: 0 0 auto; margin: 0; border-radius: 6px;
+  border: 2px solid var(--bar); background: var(--card);
+  appearance: none; -webkit-appearance: none; cursor: pointer; position: relative;
+}
+.chk:checked { background: var(--key); border-color: var(--key); }
+.chk:checked::after {
+  content: '✓'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  color: var(--on-key); font-size: 14px; font-weight: 700; line-height: 1;
+}
+.chk:focus-visible { outline: 2px solid var(--key); outline-offset: 2px; }
+.tool-body { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; margin-top: 8px; padding-left: 32px; }
+.tool.is-off .tool-body { opacity: .45; }
+.tool.is-off .cat { color: var(--quiet); }
+.sel, .txt {
+  width: 100%; height: 44px; border: 0; border-radius: var(--r-sm); background: var(--fill); color: var(--text);
+  font: inherit; font-size: 13px; font-weight: 600; padding: 0 28px 0 10px; min-width: 0;
+  appearance: none; -webkit-appearance: none; text-overflow: ellipsis;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23868D96' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 10px center;
+}
+.txt { padding-right: 10px; background-image: none; }
+.sel:focus-visible, .txt:focus-visible { outline: 2px solid var(--key); outline-offset: 1px; }
+
+/* summary cards */
+.summaries { display: grid; gap: 12px; grid-template-columns: 1fr; }
+@media (min-width: 560px) { .summaries { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.summary .cap { font-size: 13px; color: var(--quiet); line-height: 1.35; }
+@media (min-width: 560px) { .summary .cap { min-height: 2.7em; } }
+.summary .big {
+  margin-top: 4px; font-size: clamp(26px, 3.4vw, 31px); font-weight: 700; line-height: 1.1;
+  letter-spacing: -0.02em; white-space: nowrap;
+}
+.summary .unit { font-size: 14px; font-weight: 500; color: var(--quiet); margin-left: 4px; letter-spacing: 0; }
+.summary .sub { margin-top: 6px; font-size: 13px; color: var(--quiet); line-height: 1.4; }
+.summary-main { background: var(--key); color: var(--on-key); }
+.summary-main .cap, .summary-main .unit, .summary-main .sub { color: inherit; opacity: .72; }
+.summary .tag { margin-top: 8px; }
+
+/* tags */
+.tag {
+  display: inline-block; font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 999px;
+  white-space: nowrap; line-height: 1.35; vertical-align: 1px;
+}
+.tag-best { background: var(--good-bg); color: var(--good); }
+.tag-warn { background: var(--warn-bg); color: var(--warn); }
+.tag-quiet { background: var(--fill); color: var(--quiet); }
+
+/* chart */
+.chart { display: grid; gap: 14px; }
+.bar-row { display: grid; gap: 6px; min-width: 0; }
+.bar-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.bar-name { font-size: 14px; font-weight: 600; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; min-width: 0; }
+.bar-val { font-size: 14px; font-weight: 700; white-space: nowrap; }
+.bar-track { height: 12px; border-radius: 999px; background: var(--fill); overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 999px; background: var(--bar); }
+.bar-row.is-ls .bar-fill { background: var(--warn-bar); }
+.bar-row.is-ls .bar-val { color: var(--warn); }
+.bar-row.is-best .bar-fill { background: var(--key); }
+.bar-row.is-best .bar-track { background: var(--track); }
+
+/* table */
+.cmp { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 14px; }
+.cmp th {
+  text-align: right; font-weight: 500; color: var(--quiet); font-size: 12.5px;
+  padding: 0 10px 10px; line-height: 1.3; vertical-align: bottom;
+}
+.cmp th:first-child { text-align: left; padding-left: 0; }
+.cmp th:last-child { padding-right: 0; }
+.cmp td { padding: 13px 10px; text-align: right; vertical-align: top; }
+.cmp td:first-child { text-align: left; padding-left: 0; }
+.cmp td:last-child { padding-right: 0; }
+.cmp tr.is-baseline td { background: var(--warn-bg); }
+.cmp tr.is-baseline td:first-child { border-radius: var(--r-sm) 0 0 var(--r-sm); padding-left: 12px; }
+.cmp tr.is-baseline td:last-child { border-radius: 0 var(--r-sm) var(--r-sm) 0; }
+.cmp tr.is-total td { border-top: 2px solid var(--track); font-weight: 700; }
+.pl-name { font-weight: 600; font-size: 14px; line-height: 1.35; }
+.cell-sub { font-size: 12px; color: var(--quiet); margin-top: 2px; line-height: 1.4; }
+.cell-val .strong { font-weight: 700; }
+.delta-pos { font-weight: 600; color: var(--good); }
+.delta-neg { color: var(--quiet); }
+@media (max-width: 719px) {
+  .cmp thead { display: none; }
+  .cmp, .cmp tbody, .cmp tr, .cmp td { display: block; width: 100%; }
+  .cmp tr { background: var(--fill); border-radius: var(--r-sm); padding: 12px 14px 8px; margin-bottom: 10px; }
+  .cmp tr.is-baseline { background: var(--warn-bg); }
+  .cmp tr.is-total { border-top: 0; }
+  .cmp td { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 5px 0; text-align: right; }
+  .cmp td::before { content: attr(data-label); font-size: 13px; color: var(--quiet); text-align: left; flex: 0 0 auto; }
+  .cmp td.cell-platform { display: block; text-align: left; padding: 0 0 6px; }
+  .cmp td.cell-platform::before { content: none; }
+  .cmp tr.is-baseline td { background: transparent; border-radius: 0; padding-left: 0; }
+  .cmp td:last-child { padding-right: 0; }
+  .cell-val { min-width: 0; text-align: right; }
+  .cmp td.cell-platform .cell-val { text-align: left; }
+}
+
+/* buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px;
+  border-radius: 999px; border: 0; font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer;
+  transition: transform 120ms ease-out, opacity 120ms ease-out; white-space: nowrap;
+}
+.btn:active { transform: scale(.97); }
+.btn-key { background: var(--key); color: var(--on-key); }
+.btn-fill { background: var(--fill); color: var(--text); }
+
+/* cta card */
+.cta-card { display: grid; gap: 14px; }
+.cta-card h2 { margin: 0 0 4px; font-size: 19px; letter-spacing: -0.01em; }
+.cta-card p { margin: 0; font-size: 14px; color: var(--quiet); line-height: 1.5; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.cta-card .hint { margin: 0; }
+@media (min-width: 760px) {
+  .cta-card { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+  .cta-card .hint { grid-column: 1 / -1; }
+}
+
+/* alternatives / feature cards */
+.cards-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); margin-top: 14px; }
+.alt { display: flex; flex-direction: column; gap: 8px; }
+.alt h3 { margin: 0; font-size: 17px; letter-spacing: -0.01em; }
+.alt-fee { margin: 0; font-size: 13px; font-weight: 600; line-height: 1.45; }
+.alt-desc { margin: 0; font-size: 14px; color: var(--quiet); line-height: 1.5; flex: 1 1 auto; }
+.alt .btn { align-self: flex-start; margin-top: 4px; }
+
+/* prose, faq, sources */
+.prose { margin-top: 36px; }
+.prose h2 { font-size: 21px; letter-spacing: -0.015em; margin: 34px 0 10px; line-height: 1.25; }
+.prose h2:first-child { margin-top: 0; }
+.prose p { margin: 0 0 12px; max-width: 74ch; line-height: 1.62; }
+.prose a { text-underline-offset: 2px; }
+.faq { display: grid; gap: 10px; margin-top: 14px; }
+.faq details { background: var(--card); border-radius: var(--r-sm); }
+.faq summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  min-height: 44px; padding: 14px 16px; font-weight: 600; font-size: 15px; line-height: 1.4;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; font-size: 20px; font-weight: 400; color: var(--quiet); line-height: 1; flex: 0 0 auto; }
+.faq details[open] summary::after { content: '–'; }
+.faq .faq-body { padding: 0 16px 16px; font-size: 14px; color: var(--quiet); line-height: 1.6; }
+.faq .faq-body p { margin: 0 0 8px; }
+.faq .faq-body p:last-child { margin-bottom: 0; }
+.sources { margin: 8px 0 0; padding-left: 18px; font-size: 13.5px; color: var(--quiet); line-height: 1.7; }
+.sources a { color: var(--text); }
+footer { margin-top: 40px; font-size: 12.5px; color: var(--quiet); line-height: 1.6; }
+footer p { margin: 0 0 8px; max-width: 80ch; }
+footer strong { color: var(--text); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <h1>Agency Marketing Stack Cost Calculator</h1>
+    <p class="lede">Tick the tools your agency or business pays for every month to see what your stack really costs — and how much GoHighLevel Starter ($97/mo) or Unlimited ($297/mo) would save you. <span class="quiet">Prices verified December 2026.</span></p>
+  </header>
+
+  <div class="layout">
+    <section class="card inputs" aria-labelledby="inputsTitle">
+      <div class="card-head">
+        <h2 class="card-title" id="inputsTitle">Your monthly stack</h2>
+        <span class="total-pill"><strong id="inputTotal">$345</strong>/mo</span>
+      </div>
+
+      <div id="toolsList" class="tools"></div>
+
+      <div class="field">
+        <div class="field-head">
+          <label for="subNum">Client accounts you manage</label>
+          <div class="num-wrap"><input id="subNum" type="number" inputmode="numeric" min="0" max="50" step="1" value="1" aria-label="Client sub-accounts you manage"><span class="suffix">accts</span></div>
+        </div>
+        <input id="subRange" type="range" min="0" max="20" step="1" value="1" aria-label="Client sub-accounts slider">
+      </div>
+
+      <div class="field">
+        <div class="field-head"><span class="label" id="billLabel">GoHighLevel billing</span></div>
+        <div class="seg" role="group" aria-labelledby="billLabel">
+          <button type="button" class="seg-btn is-on" data-billing="monthly" aria-pressed="true">Monthly · $97 / $297</button>
+          <button type="button" class="seg-btn" data-billing="annual" aria-pressed="false">Annual · 2 months free</button>
+        </div>
+      </div>
+
+      <p class="hint">USD list prices checked December 2026. Every price is editable — put in what you actually pay. HighLevel usage charges (SMS, calls, email sends, AI) are billed separately on every plan. Annual billing on HighLevel: $970/yr Starter ($80.83/mo), $2,970/yr Unlimited ($247.50/mo).</p>
+    </section>
+
+    <div class="results">
+
+      <section class="summaries" aria-label="Results summary">
+        <div class="card summary summary-main">
+          <div class="cap" id="mainCap">Savings with GoHighLevel Starter</div>
+          <div class="big"><span id="mainBig">$248</span><span class="unit" id="mainUnit">/mo</span></div>
+          <div class="sub" id="mainSub">—</div>
+        </div>
+        <div class="card summary">
+          <div class="cap">Your current stack</div>
+          <div class="big"><span id="stackBig">$345</span><span class="unit">/mo</span></div>
+          <div class="sub" id="stackSub">—</div>
+        </div>
+        <div class="card summary">
+          <div class="cap" id="beCap">Break-even vs Starter</div>
+          <div class="big"><span id="beBig">$97</span><span class="unit">/mo</span></div>
+          <div class="sub" id="beSub">—</div>
+          <div><span class="tag tag-quiet" id="beTag">—</span></div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="chartTitle">
+        <div class="card-head">
+          <h2 class="card-title" id="chartTitle">Monthly cost comparison</h2>
+          <span class="quiet small">your stack vs GoHighLevel</span>
+        </div>
+        <div id="chart" class="chart"></div>
+        <p class="hint">Lower is cheaper. GoHighLevel Starter pays for itself once the tools it replaces cost more than $97/mo (or $80.83/mo billed annually); Unlimited breaks even at $297/mo — or immediately if you manage more than 3 client accounts.</p>
+      </section>
+
+      <section class="card" aria-labelledby="tableTitle">
+        <div class="card-head">
+          <h2 class="card-title" id="tableTitle">Detailed comparison</h2>
+          <a id="csvLink" class="btn btn-fill" download="agency-stack-comparison.csv" href="#">Export CSV</a>
+        </div>
+        <table class="cmp">
+          <thead>
+            <tr>
+              <th scope="col">Option</th>
+              <th scope="col">Monthly cost</th>
+              <th scope="col">Annual cost</th>
+              <th scope="col">vs your stack /mo</th>
+              <th scope="col">vs your stack /yr</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+        <p class="hint">"vs your stack" shows how much you'd save (positive) or pay more (negative) compared with your current tools. For GoHighLevel, annual cost follows the billing switch above: monthly billing ×12 ($1,164 Starter / $3,564 Unlimited) or the annual price ($970 / $2,970).</p>
+      </section>
+
+      <section class="card" aria-labelledby="bdTitle">
+        <div class="card-head">
+          <h2 class="card-title" id="bdTitle">What GoHighLevel replaces</h2>
+          <span class="quiet small" id="bdCount">—</span>
+        </div>
+        <table class="cmp">
+          <thead>
+            <tr>
+              <th scope="col">Your tool</th>
+              <th scope="col">Monthly</th>
+              <th scope="col">Annual</th>
+              <th scope="col">GoHighLevel equivalent</th>
+            </tr>
+          </thead>
+          <tbody id="breakdownBody"></tbody>
+        </table>
+        <p class="hint">Every feature listed is included in both GoHighLevel Starter and Unlimited. Usage-based charges (SMS/MMS, calls, phone numbers, email sends, AI) apply on every plan.</p>
+      </section>
+
+      <section class="card cta-card" aria-labelledby="ctaTitle">
+        <div>
+          <h2 id="ctaTitle">Ready to consolidate?</h2>
+          <p>Try GoHighLevel free for 14 days. Every plan includes unlimited contacts &amp; users and all core features.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-key" href="https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11" target="_blank" rel="sponsored noopener">Start 14-day free trial</a>
+          <a class="btn btn-fill" href="https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11" target="_blank" rel="sponsored noopener">See GoHighLevel pricing</a>
+        </div>
+        <p class="hint">Affiliate links: if you sign up through them, we may earn a commission at no extra cost to you. The comparison above uses published list prices and is not influenced by commissions.</p>
+      </section>
+
+    </div>
+  </div>
+
+  <section class="prose" aria-labelledby="whyTitle">
+    <h2 id="whyTitle">What consolidating your stack into GoHighLevel saves</h2>
+    <p id="dynSummary">Tick the tools your business pays for to see your monthly and annual total — then compare it with GoHighLevel Starter ($97/mo) and Unlimited ($297/mo).</p>
+    <p>Most agencies and service businesses end up paying for the same job several times: a funnel builder, an email platform with a CRM, a booking tool, a form builder, an SMS service and a course or community platform. Each $12–$297 subscription looks small on its own; together they add up to several hundred dollars a month, and every one of them has its own login, billing cycle and per-use fees.</p>
+    <p>GoHighLevel puts those tools in one platform: websites and funnels, email and SMS campaigns, CRM and pipelines, calendars, forms and surveys, workflow automation, courses and communities. The comparison above uses published USD list prices as of December 2026; if you pay annual discounts or usage fees on your current tools, enter the amount you actually pay so the numbers stay honest.</p>
+  </section>
+
+  <section class="prose" aria-labelledby="planTitle">
+    <h2 id="planTitle">GoHighLevel Starter vs Unlimited: which one do you need?</h2>
+    <p>Both plans include every core feature and unlimited contacts and users. The difference is capacity and agency billing, not marketing features — which is why the calculator only asks how many client accounts you manage.</p>
+    <div class="cards-grid">
+      <article class="card alt">
+        <h3>GoHighLevel Starter</h3>
+        <p class="alt-fee">$97/mo · $970/yr (≈ $80.83/mo) · 3 sub-accounts · all core features</p>
+        <p class="alt-desc">Best for a single business, a freelancer or a new agency: funnels and websites, email and SMS, CRM, calendars, forms, workflows, courses and communities. Unlimited contacts and users. 14-day free trial.</p>
+        <a class="btn btn-key" href="https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11" target="_blank" rel="sponsored noopener">Visit GoHighLevel</a>
+      </article>
+      <article class="card alt">
+        <h3>GoHighLevel Unlimited</h3>
+        <p class="alt-fee">$297/mo · $2,970/yr (≈ $247.50/mo) · unlimited sub-accounts · API access</p>
+        <p class="alt-desc">Everything in Starter plus unlimited client accounts, API access, phone and email usage rebilling at cost, and the branded desktop app. Built for agencies adding clients without adding software bills.</p>
+        <a class="btn btn-fill" href="https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11" target="_blank" rel="sponsored noopener">See GoHighLevel pricing</a>
+      </article>
+      <article class="card alt">
+        <h3>$497/mo tier (SaaS mode)</h3>
+        <p class="alt-fee">$497/mo · $4,970/yr · rebilling with markup · SaaS mode</p>
+        <p class="alt-desc">Adds SaaS mode (reselling HighLevel as your own software) and usage rebilling with a markup. Only worth it if you plan to resell the platform itself — this calculator does not include it.</p>
+        <a class="btn btn-fill" href="https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11" target="_blank" rel="sponsored noopener">Compare plans</a>
+      </article>
+    </div>
+    <p>Break-even is simple: Starter beats your stack as soon as the tools it replaces cost more than <strong>$97/mo</strong> ($80.83/mo on annual billing), and Unlimited beats it above <strong>$297/mo</strong> ($247.50/mo annual). If you manage 4 or more client accounts, Starter's 3 sub-accounts are not enough, so the calculator compares you with Unlimited.</p>
+  </section>
+
+  <section class="prose" aria-labelledby="incTitle">
+    <h2 id="incTitle">What GoHighLevel includes</h2>
+    <p>Core features listed on HighLevel's pricing page (December 2026). Items marked * have usage-based charges on top of the subscription.</p>
+    <div class="cards-grid">
+      <article class="card alt">
+        <h3>Website &amp; funnel builder</h3>
+        <p class="alt-desc">Drag-and-drop funnels, landing pages, websites, domain management and Funnel AI.</p>
+      </article>
+      <article class="card alt">
+        <h3>Email + SMS marketing *</h3>
+        <p class="alt-desc">Campaign builder, two-way email and SMS, and LC Email at $0.675 per 1,000 emails.</p>
+      </article>
+      <article class="card alt">
+        <h3>CRM &amp; pipelines</h3>
+        <p class="alt-desc">Contacts, pipelines, opportunities, unified conversations, custom dashboards and reporting.</p>
+      </article>
+      <article class="card alt">
+        <h3>Booking calendars</h3>
+        <p class="alt-desc">Calendars, reminders, round-robin and team booking built into the same CRM.</p>
+      </article>
+      <article class="card alt">
+        <h3>Forms, surveys &amp; quizzes</h3>
+        <p class="alt-desc">Form builder, survey builder and quizzes that trigger workflows automatically.</p>
+      </article>
+      <article class="card alt">
+        <h3>Workflow automation</h3>
+        <p class="alt-desc">Workflow builder, campaign builder and triggers that connect every tool in the account.</p>
+      </article>
+      <article class="card alt">
+        <h3>Courses &amp; communities</h3>
+        <p class="alt-desc">Online courses and member communities inside the same platform.</p>
+      </article>
+      <article class="card alt">
+        <h3>Reputation, ads &amp; social</h3>
+        <p class="alt-desc">Reviews AI*, online reputation management, Ad Manager, social media management and prospecting.</p>
+      </article>
+      <article class="card alt">
+        <h3>Payments, invoicing &amp; mobile</h3>
+        <p class="alt-desc">Payments and invoicing, HighLevel mobile app, Conversation AI* and Voice AI*.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="prose" aria-labelledby="faqTitle">
+    <h2 id="faqTitle">Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>What is GoHighLevel and what does it replace?</summary>
+        <div class="faq-body"><p>GoHighLevel (also branded HighLevel) is an all-in-one marketing and CRM platform for agencies and local businesses. One subscription includes a website and funnel builder, email and SMS marketing, CRM and pipelines, booking calendars, forms and surveys, workflow automation, courses and communities, reputation management and more — the jobs that teams usually pay ClickFunnels, ActiveCampaign, Calendly, Typeform, SimpleTexting and a course platform separately to do.</p></div>
+      </details>
+      <details>
+        <summary>How much does GoHighLevel cost?</summary>
+        <div class="faq-body"><p>As of December 2026, HighLevel lists three plans: Starter at $97/mo or $970/yr (3 sub-accounts), Unlimited at $297/mo or $2,970/yr (unlimited sub-accounts, API access, usage rebilling at cost) and a $497/mo tier for SaaS mode and rebilling with markup. Every plan includes unlimited contacts and users and starts with a 14-day free trial. SMS, calls, email sends and AI usage are billed separately as usage.</p></div>
+      </details>
+      <details>
+        <summary>Is GoHighLevel cheaper than keeping a separate stack?</summary>
+        <div class="faq-body"><p>It depends on what your stack costs. The calculator compares your exact stack with GoHighLevel Starter ($97/mo) and Unlimited ($297/mo). If your tools total $345/mo (the default example: ClickFunnels Launch $97, ActiveCampaign Plus $59, Calendly Standard $12, Typeform Basic $39, SimpleTexting 1,000 credits $49 and Circle Professional $89), Starter saves about $248/mo ($2,976/yr) at list prices. If your stack costs less than $97/mo, keeping it is cheaper on price alone.</p></div>
+      </details>
+      <details>
+        <summary>Should I pick GoHighLevel Starter or Unlimited?</summary>
+        <div class="faq-body"><p>Starter ($97/mo) includes all core features and up to 3 sub-accounts — enough for a single business or a new agency. Unlimited ($297/mo) adds unlimited sub-accounts, API access, usage rebilling at cost and the branded desktop app. Pick Unlimited if you manage more than 3 client accounts or need the API; otherwise Starter's break-even is the lower one at $97/mo.</p></div>
+      </details>
+      <details>
+        <summary>What is a sub-account?</summary>
+        <div class="faq-body"><p>A sub-account (also called a client account or location) is where one business's contacts, funnels, calendars and workflows live. Your agency account sits above them and you switch between them from one login. Starter includes 3 sub-accounts; Unlimited includes unlimited sub-accounts.</p></div>
+      </details>
+      <details>
+        <summary>Are SMS, email, calls and AI included in the price?</summary>
+        <div class="faq-body"><p>No. Every HighLevel plan has usage-based charges for the phone system (phone numbers, calls, SMS/MMS, billed at Twilio rates), email (LC Email is $0.675 per 1,000 emails) and AI features such as Conversation AI and Voice AI. Your existing tools have similar usage costs — SimpleTexting charges per SMS credit and ClickFunnels charges $0.675 per 1,000 emails — so compare usage separately from subscription prices.</p></div>
+      </details>
+      <details>
+        <summary>Can I resell GoHighLevel to clients or pass usage costs on?</summary>
+        <div class="faq-body"><p>On Unlimited ($297/mo) you can rebill phone and email usage to each client at cost. Rebilling with a markup, and SaaS mode for reselling HighLevel as your own software, require the $497/mo tier according to HighLevel's official pricing guide (December 2026).</p></div>
+      </details>
+      <details>
+        <summary>Does GoHighLevel have a free trial?</summary>
+        <div class="faq-body"><p>Yes. HighLevel's pricing page advertises a 14-day free trial on each plan, with no long-term contract.</p></div>
+      </details>
+      <details>
+        <summary>How were the prices in this calculator verified?</summary>
+        <div class="faq-body"><p>All prices are USD list prices checked in December 2026 against each provider's official pricing page, linked in the sources below. They exclude taxes, annual discounts on competitor tools and optional add-ons. Vendors change pricing without notice — confirm the current price on the official page before you switch.</p></div>
+      </details>
+    </div>
+
+    <h2>Sources (checked December 2026)</h2>
+    <ul class="sources">
+      <li>HighLevel — <a href="https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11" target="_blank" rel="sponsored noopener">Pricing</a> and <a href="https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide" target="_blank" rel="noopener">Pricing guide (updated Dec 9, 2026)</a></li>
+      <li>ClickFunnels — <a href="https://support.myclickfunnels.com/docs/clickfunnels-pricing/" target="_blank" rel="noopener">Pricing (updated Dec 7, 2026)</a></li>
+      <li>ActiveCampaign — <a href="https://www.activecampaign.com/pricing" target="_blank" rel="noopener">Pricing</a></li>
+      <li>HubSpot — <a href="https://www.hubspot.com/pricing/marketing" target="_blank" rel="noopener">Marketing Hub pricing</a></li>
+      <li>Calendly — <a href="https://calendly.com/pricing" target="_blank" rel="noopener">Pricing</a></li>
+      <li>Typeform — <a href="https://www.typeform.com/pricing" target="_blank" rel="noopener">Pricing</a></li>
+      <li>SimpleTexting — <a href="https://simpletexting.com/pricing/" target="_blank" rel="noopener">Pricing</a></li>
+      <li>Circle — <a href="https://circle.so/pricing" target="_blank" rel="noopener">Pricing</a></li>
+      <li>Kajabi — <a href="https://www.kajabi.com/pricing" target="_blank" rel="noopener">Pricing</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p><strong>Affiliate disclosure:</strong> Some links on this page are affiliate links, including the GoHighLevel links. If you sign up through them, we may earn a commission at no extra cost to you. The comparison is calculated from the published list prices shown and is not influenced by commissions.</p>
+    <p><strong>Prices verified December 2026.</strong> Rates are USD list prices based on each provider's official pricing page and documentation. They exclude taxes, annual discounts on competitor tools, usage fees, optional add-ons and currency conversion. Providers can change pricing at any time — confirm on the official page before signing up. This calculator is for information only and is not financial, tax or legal advice. Independent tool; not endorsed by any provider listed.</p>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var HL_MAIN = 'https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11';
+  var HL_PRICING = 'https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11';
+
+  var HL_PLANS = {
+    starter: {
+      id: 'starter', name: 'GoHighLevel Starter', monthly: 97, annual: 970, maxAccounts: 3,
+      desc: 'All core features · up to 3 sub-accounts'
+    },
+    unlimited: {
+      id: 'unlimited', name: 'GoHighLevel Unlimited', monthly: 297, annual: 2970, maxAccounts: 999999,
+      desc: 'Everything in Starter · unlimited sub-accounts · API access · rebilling at cost'
+    }
+  };
+
+  var TOOLS = [
+    { id: 'funnels', category: 'Funnels & landing pages', replaces: 'Website & funnel builder', on: true, def: 0,
+      presets: [
+        { name: 'ClickFunnels Launch', price: 97 },
+        { name: 'ClickFunnels Scale', price: 197 },
+        { name: 'ClickFunnels Optimize', price: 297 }
+      ] },
+    { id: 'email', category: 'Email marketing & CRM', replaces: 'Email + CRM & pipelines', on: true, def: 1,
+      presets: [
+        { name: 'ActiveCampaign Starter', price: 19 },
+        { name: 'ActiveCampaign Plus', price: 59 },
+        { name: 'ActiveCampaign Pro', price: 99 },
+        { name: 'HubSpot Starter', price: 20 }
+      ] },
+    { id: 'booking', category: 'Booking & scheduling', replaces: 'Booking calendars', on: true, def: 0,
+      presets: [
+        { name: 'Calendly Standard', price: 12 },
+        { name: 'Calendly Teams', price: 20 },
+        { name: 'Calendly Standard Plus', price: 24 }
+      ] },
+    { id: 'forms', category: 'Forms & surveys', replaces: 'Forms, surveys & quizzes', on: true, def: 0,
+      presets: [
+        { name: 'Typeform Basic', price: 39 },
+        { name: 'Typeform Plus', price: 79 },
+        { name: 'Typeform Business', price: 129 }
+      ] },
+    { id: 'sms', category: 'SMS & automations', replaces: '2-way SMS + workflow automation', on: true, def: 1,
+      presets: [
+        { name: 'SimpleTexting 500 credits', price: 29 },
+        { name: 'SimpleTexting 1,000 credits', price: 49 },
+        { name: 'SimpleTexting 2,000 credits', price: 79 }
+      ] },
+    { id: 'courses', category: 'Courses & community', replaces: 'Courses & communities', on: true, def: 0,
+      presets: [
+        { name: 'Circle Professional', price: 89 },
+        { name: 'Kajabi Basic', price: 179 },
+        { name: 'Kajabi Growth', price: 249 }
+      ] },
+    { id: 'custom', category: 'Other tool', replaces: 'Workflow automation & integrations', on: false, def: -1, custom: true,
+      presets: [] }
+  ];
+
+  var DEFAULTS = { subaccounts: 1, billing: 'monthly' };
+  var LIMITS = { subaccounts: [0, 50], price: [0, 100000] };
+
+  function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
+  function fmtNum(v) { return String(Math.round(v * 100) / 100); }
+
+  var fmt0 = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+  var fmt2 = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c];
+    });
+  }
+
+  function buildDefaultState() {
+    var tools = {};
+    TOOLS.forEach(function (def) {
+      var preset = def.custom ? null : def.presets[def.def];
+      tools[def.id] = {
+        on: !!def.on,
+        preset: def.custom ? -1 : def.def,
+        price: preset ? preset.price : 0,
+        name: def.custom ? 'Other tool' : (preset ? preset.name : def.category)
+      };
+    });
+    return { subaccounts: DEFAULTS.subaccounts, billing: DEFAULTS.billing, tools: tools };
+  }
+
+  function compute(state) {
+    var tools = TOOLS.map(function (def) {
+      var st = (state.tools && state.tools[def.id]) || {};
+      var presetIdx = def.custom ? -1 : ((typeof st.preset === 'number' && st.preset >= 0 && st.preset < def.presets.length) ? st.preset : def.def);
+      var preset = def.custom ? null : def.presets[presetIdx];
+      var price = clamp(Number(st.price) || 0, LIMITS.price[0], LIMITS.price[1]);
+      var baseName = def.custom
+        ? (String(st.name == null ? '' : st.name).trim() || 'Other tool')
+        : (preset ? preset.name : def.category);
+      var name = baseName;
+      if (preset && Math.abs(price - preset.price) > 0.005) name = baseName + ' (custom price)';
+      return {
+        id: def.id, category: def.category, replaces: def.replaces,
+        name: name, price: price, annual: price * 12, on: !!st.on, custom: !!def.custom
+      };
+    });
+
+    var active = tools.filter(function (t) { return t.on; });
+    var stackMonthly = 0;
+    active.forEach(function (t) { stackMonthly += t.price; });
+    var stackAnnual = stackMonthly * 12;
+
+    var sub = clamp(Math.round(Number(state.subaccounts) || 0), LIMITS.subaccounts[0], LIMITS.subaccounts[1]);
+    var billing = state.billing === 'annual' ? 'annual' : 'monthly';
+
+    function makePlan(id) {
+      var p = HL_PLANS[id];
+      var monthly = billing === 'annual' ? p.annual / 12 : p.monthly;
+      var annual = billing === 'annual' ? p.annual : p.monthly * 12;
+      return {
+        id: id, name: p.name, monthly: monthly, annual: annual, desc: p.desc,
+        eligible: sub <= p.maxAccounts,
+        saveMo: stackMonthly - monthly,
+        saveYr: stackAnnual - annual
+      };
+    }
+
+    var starter = makePlan('starter');
+    var unlimited = makePlan('unlimited');
+    var keep = {
+      id: 'keep', name: 'Your current stack', monthly: stackMonthly, annual: stackAnnual,
+      desc: active.length ? (active.length + ' tool' + (active.length === 1 ? '' : 's') + ' at your current vendors') : 'No tools selected',
+      eligible: true, saveMo: 0, saveYr: 0
+    };
+    var plans = [keep, starter, unlimited];
+
+    var candidates = [keep];
+    if (starter.eligible) candidates.push(starter);
+    candidates.push(unlimited);
+    var best = candidates[0];
+    candidates.forEach(function (c) { if (c.annual < best.annual - 0.005) best = c; });
+
+    var bePlan = sub <= HL_PLANS.starter.maxAccounts ? starter : unlimited;
+
+    return {
+      tools: tools, active: active, toolCount: active.length,
+      stackMonthly: stackMonthly, stackAnnual: stackAnnual,
+      subaccounts: sub, billing: billing,
+      starter: starter, unlimited: unlimited, keep: keep, plans: plans,
+      bestId: best.id, best: best, bePlan: bePlan,
+      beDiffMo: stackMonthly - bePlan.monthly
+    };
+  }
+
+  function dynSentence(r) {
+    if (!r.toolCount) {
+      return 'Tick the tools your business pays for on the left to see your stack total and what GoHighLevel would cost in its place.';
+    }
+    var s = 'Your <strong>' + r.toolCount + ' tool' + (r.toolCount === 1 ? '' : 's') + '</strong> cost <strong>' + fmt0.format(r.stackMonthly) + '/mo</strong> (<strong>' + fmt0.format(r.stackAnnual) + '/yr</strong>). ';
+    s += 'GoHighLevel Starter is <strong>' + fmt2.format(r.starter.monthly) + '/mo</strong> (' + fmt2.format(r.starter.annual) + '/yr) — <strong>' + fmt2.format(Math.abs(r.starter.saveMo)) + '/mo ' + (r.starter.saveMo >= 0 ? 'less' : 'more') + '</strong>. ';
+    s += 'GoHighLevel Unlimited is <strong>' + fmt2.format(r.unlimited.monthly) + '/mo</strong> — ' + (r.unlimited.saveMo >= 0 ? '<strong>' + fmt2.format(r.unlimited.saveMo) + '/mo less</strong>' : fmt2.format(-r.unlimited.saveMo) + '/mo more') + '. ';
+    if (r.bestId === 'keep') {
+      s += 'At this spend, keeping your current stack is the cheapest option.';
+    } else {
+      s += 'Best fit for your stack: <strong>' + esc(r.best.name) + '</strong>, saving <strong>' + fmt0.format(r.best.saveMo) + '/mo</strong> (<strong>' + fmt0.format(r.best.saveYr) + '/yr</strong>).';
+    }
+    return s;
+  }
+
+  function csvCell(v) {
+    v = String(v);
+    return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+  }
+
+  function buildCsv(r, inp) {
+    var lines = [];
+    lines.push(['Category', 'Tool', 'Monthly (USD)', 'Annual (USD)', 'Replaced by GoHighLevel (Starter & Unlimited)'].map(csvCell).join(','));
+    r.active.forEach(function (t) {
+      lines.push([t.category, t.name, t.price.toFixed(2), t.annual.toFixed(2), t.replaces].map(csvCell).join(','));
+    });
+    lines.push(['Total', r.toolCount + ' tool' + (r.toolCount === 1 ? '' : 's'), r.stackMonthly.toFixed(2), r.stackAnnual.toFixed(2), ''].map(csvCell).join(','));
+    lines.push('');
+    lines.push(['Option', 'Monthly (USD)', 'Annual (USD)', 'Savings vs current stack (USD/mo)', 'Savings vs current stack (USD/yr)', 'Notes'].map(csvCell).join(','));
+    r.plans.forEach(function (x) {
+      var note = x.desc;
+      if (x.id === 'starter' && !x.eligible) note += ' — needs Unlimited above 3 sub-accounts';
+      lines.push([
+        (x.id === r.bestId ? x.name + ' (Best fit)' : x.name),
+        x.monthly.toFixed(2), x.annual.toFixed(2),
+        x.id === 'keep' ? '0.00' : x.saveMo.toFixed(2),
+        x.id === 'keep' ? '0.00' : x.saveYr.toFixed(2),
+        note
+      ].map(csvCell).join(','));
+    });
+    lines.push('');
+    lines.push('Assumptions');
+    lines.push(['GoHighLevel billing', inp.billing === 'annual' ? 'Annual (Starter $970/yr, Unlimited $2,970/yr)' : 'Monthly (Starter $97/mo, Unlimited $297/mo)'].map(csvCell).join(','));
+    lines.push(['Client sub-accounts you manage', String(r.subaccounts)].map(csvCell).join(','));
+    lines.push(['Best fit', r.best.name].map(csvCell).join(','));
+    lines.push(['Break-even plan', (r.bePlan.id === 'starter' ? 'Starter' : 'Unlimited') + ' at ' + r.bePlan.monthly.toFixed(2) + '/mo'].map(csvCell).join(','));
+    lines.push(['Prices verified', 'December 2026 (USD list prices, taxes excluded)'].map(csvCell).join(','));
+    lines.push(['Note', 'HighLevel usage charges (SMS/MMS, calls, phone numbers, email sends, AI) are billed separately on every plan. Competitor tools may also have usage fees or annual discounts not modeled here.'].map(csvCell).join(','));
+    return '\uFEFF' + lines.join('\r\n') + '\r\n';
+  }
+
+  var state = buildDefaultState();
+
+  function toolRowHtml(def) {
+    var st = state.tools[def.id];
+    var h = '<div class="tool' + (st.on ? '' : ' is-off') + '" data-tool="' + def.id + '">';
+    h += '<div class="tool-head">';
+    h += '<input type="checkbox" class="chk" id="on-' + def.id + '"' + (st.on ? ' checked' : '') + ' aria-label="Include ' + esc(def.category) + ' in my stack">';
+    h += '<label class="cat" for="on-' + def.id + '">' + esc(def.category) + '</label>';
+    h += '</div><div class="tool-body">';
+    if (def.custom) {
+      h += '<input type="text" class="txt" id="name-custom" maxlength="40" value="' + esc(st.name) + '" placeholder="Tool name" aria-label="Name of other tool">';
+    } else {
+      h += '<select class="sel" id="sel-' + def.id + '" aria-label="' + esc(def.category) + ' plan">';
+      def.presets.forEach(function (p, i) {
+        h += '<option value="' + i + '"' + (i === st.preset ? ' selected' : '') + '>' + esc(p.name + ' — $' + p.price + '/mo') + '</option>';
+      });
+      h += '</select>';
+    }
+    h += '<div class="num-wrap mini"><span class="aff">$</span><input id="price-' + def.id + '" type="number" inputmode="decimal" min="0" max="100000" step="any" value="' + fmtNum(st.price) + '" aria-label="' + esc(def.category) + ' monthly price in US dollars"><span class="suffix">/mo</span></div>';
+    h += '</div></div>';
+    return h;
+  }
+
+  function saveTool(id, field) {
+    try {
+      var v = state.tools[id][field];
+      if (typeof v === 'boolean') v = v ? '1' : '0';
+      localStorage.setItem('asc_' + id + '_' + field, String(v));
+    } catch (e) { /* ignore */ }
+  }
+
+  function saveMeta(field) {
+    try { localStorage.setItem('asc_' + field, String(state[field])); } catch (e) { /* ignore */ }
+  }
+
+  function loadState() {
+    try {
+      TOOLS.forEach(function (def) {
+        var st = state.tools[def.id];
+        var rawOn = localStorage.getItem('asc_' + def.id + '_on');
+        if (rawOn === '1') st.on = true; else if (rawOn === '0') st.on = false;
+        if (!def.custom) {
+          var rawPreset = localStorage.getItem('asc_' + def.id + '_preset');
+          if (rawPreset !== null && rawPreset !== '') {
+            var pi = parseInt(rawPreset, 10);
+            if (Number.isFinite(pi) && pi >= 0 && pi < def.presets.length) st.preset = pi;
+          }
+        } else {
+          var rawName = localStorage.getItem('asc_custom_name');
+          if (rawName !== null) st.name = rawName.slice(0, 40);
+        }
+        var rawPrice = localStorage.getItem('asc_' + def.id + '_price');
+        if (rawPrice !== null && rawPrice !== '') {
+          var pv = parseFloat(rawPrice);
+          if (Number.isFinite(pv)) st.price = clamp(pv, LIMITS.price[0], LIMITS.price[1]);
+        }
+      });
+      var rawSub = localStorage.getItem('asc_subaccounts');
+      if (rawSub !== null && rawSub !== '') {
+        var sv = parseInt(rawSub, 10);
+        if (Number.isFinite(sv)) state.subaccounts = clamp(sv, LIMITS.subaccounts[0], LIMITS.subaccounts[1]);
+      }
+      var rawBill = localStorage.getItem('asc_billing');
+      if (rawBill === 'annual' || rawBill === 'monthly') state.billing = rawBill;
+    } catch (e) { /* storage unavailable: defaults stand */ }
+  }
+
+  function init() {
+    var ids = ['inputTotal', 'toolsList', 'subNum', 'subRange', 'mainCap', 'mainBig', 'mainUnit', 'mainSub',
+      'stackBig', 'stackSub', 'beCap', 'beBig', 'beSub', 'beTag', 'chart', 'tableBody', 'breakdownBody', 'bdCount',
+      'csvLink', 'dynSummary'];
+    var el = {};
+    ids.forEach(function (id) { el[id] = document.getElementById(id); });
+    var segBtns = Array.prototype.slice.call(document.querySelectorAll('.seg-btn[data-billing]'));
+    var toolsList = el.toolsList;
+
+    function paintRange(range) {
+      var min = parseFloat(range.min), max = parseFloat(range.max);
+      var v = clamp(parseFloat(range.value) || 0, min, max);
+      var pct = max > min ? ((v - min) / (max - min)) * 100 : 0;
+      range.style.setProperty('--p', pct.toFixed(1) + '%');
+    }
+
+    function buildTools() {
+      var html = '';
+      TOOLS.forEach(function (def) { html += toolRowHtml(def); });
+      toolsList.innerHTML = html;
+
+      TOOLS.forEach(function (def) {
+        var onEl = document.getElementById('on-' + def.id);
+        var priceEl = document.getElementById('price-' + def.id);
+        var selEl = def.custom ? null : document.getElementById('sel-' + def.id);
+        var nameEl = def.custom ? document.getElementById('name-custom') : null;
+        var row = toolsList.querySelector('[data-tool="' + def.id + '"]');
+
+        onEl.addEventListener('change', function () {
+          state.tools[def.id].on = onEl.checked;
+          row.classList.toggle('is-off', !onEl.checked);
+          saveTool(def.id, 'on');
+          render();
+        });
+
+        if (selEl) {
+          selEl.addEventListener('change', function () {
+            var i = parseInt(selEl.value, 10);
+            if (!Number.isFinite(i) || !def.presets[i]) i = 0;
+            state.tools[def.id].preset = i;
+            state.tools[def.id].price = def.presets[i].price;
+            state.tools[def.id].name = def.presets[i].name;
+            priceEl.value = fmtNum(state.tools[def.id].price);
+            saveTool(def.id, 'preset');
+            saveTool(def.id, 'price');
+            render();
+          });
+        }
+
+        if (nameEl) {
+          nameEl.addEventListener('input', function () {
+            state.tools[def.id].name = nameEl.value.slice(0, 40);
+            saveTool(def.id, 'name');
+            render();
+          });
+        }
+
+        priceEl.addEventListener('input', function () {
+          var v = parseFloat(priceEl.value);
+          if (!Number.isFinite(v)) return; // allow the field to be cleared while typing
+          state.tools[def.id].price = clamp(v, LIMITS.price[0], LIMITS.price[1]);
+          saveTool(def.id, 'price');
+          render();
+        });
+        priceEl.addEventListener('blur', function () {
+          priceEl.value = fmtNum(state.tools[def.id].price);
+          render();
+        });
+        priceEl.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter') priceEl.blur();
+        });
+      });
+    }
+
+    function syncSubControls() {
+      el.subNum.value = String(state.subaccounts);
+      el.subRange.value = String(clamp(state.subaccounts, 0, parseFloat(el.subRange.max)));
+      paintRange(el.subRange);
+    }
+
+    el.subRange.addEventListener('input', function () {
+      var v = parseInt(el.subRange.value, 10);
+      if (!Number.isFinite(v)) return;
+      state.subaccounts = clamp(v, LIMITS.subaccounts[0], LIMITS.subaccounts[1]);
+      el.subNum.value = String(state.subaccounts);
+      saveMeta('subaccounts');
+      paintRange(el.subRange);
+      render();
+    });
+    el.subNum.addEventListener('input', function () {
+      var v = parseInt(el.subNum.value, 10);
+      if (!Number.isFinite(v)) return;
+      state.subaccounts = clamp(v, LIMITS.subaccounts[0], LIMITS.subaccounts[1]);
+      saveMeta('subaccounts');
+      el.subRange.value = String(clamp(state.subaccounts, 0, parseFloat(el.subRange.max)));
+      paintRange(el.subRange);
+      render();
+    });
+    el.subNum.addEventListener('blur', function () { syncSubControls(); });
+    el.subNum.addEventListener('keydown', function (e) { if (e.key === 'Enter') el.subNum.blur(); });
+
+    function syncBillingButtons() {
+      segBtns.forEach(function (b) {
+        var on = b.getAttribute('data-billing') === state.billing;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+    segBtns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-billing');
+        if (v !== 'monthly' && v !== 'annual') return;
+        state.billing = v;
+        saveMeta('billing');
+        syncBillingButtons();
+        render();
+      });
+    });
+
+    function syncControls() {
+      TOOLS.forEach(function (def) {
+        var st = state.tools[def.id];
+        var onEl = document.getElementById('on-' + def.id);
+        var priceEl = document.getElementById('price-' + def.id);
+        var row = toolsList.querySelector('[data-tool="' + def.id + '"]');
+        onEl.checked = !!st.on;
+        row.classList.toggle('is-off', !st.on);
+        priceEl.value = fmtNum(st.price);
+        if (def.custom) {
+          document.getElementById('name-custom').value = st.name;
+        } else {
+          document.getElementById('sel-' + def.id).value = String(st.preset);
+        }
+      });
+      syncSubControls();
+      syncBillingButtons();
+    }
+
+    var csvUrl = null;
+
+    function render() {
+      var r = compute(state);
+
+      el.inputTotal.textContent = fmt0.format(r.stackMonthly);
+
+      // summary card 1 (main)
+      if (r.bestId === 'keep') {
+        el.mainCap.textContent = 'No switch needed at your spend';
+        el.mainBig.textContent = fmt0.format(r.stackMonthly);
+        el.mainUnit.textContent = '/mo';
+        el.mainSub.textContent = 'Your stack is cheaper than the ' + (r.bePlan.id === 'starter' ? 'Starter' : 'Unlimited') + ' break-even.';
+      } else {
+        el.mainCap.textContent = 'Savings with ' + r.best.name;
+        el.mainBig.textContent = fmt0.format(r.best.saveMo);
+        el.mainUnit.textContent = '/mo';
+        el.mainSub.textContent = '= ' + fmt0.format(r.best.saveYr) + '/yr vs your ' + fmt0.format(r.stackMonthly) + '/mo stack (' + r.best.name + ' is ' + fmt2.format(r.best.monthly) + '/mo)';
+      }
+
+      // summary card 2
+      el.stackBig.textContent = fmt0.format(r.stackMonthly);
+      el.stackSub.textContent = fmt0.format(r.stackAnnual) + '/yr · ' + r.toolCount + ' tool' + (r.toolCount === 1 ? '' : 's');
+
+      // summary card 3 — break-even
+      el.beCap.textContent = 'Break-even vs ' + (r.bePlan.id === 'starter' ? 'Starter' : 'Unlimited');
+      el.beBig.textContent = fmt0.format(r.bePlan.monthly);
+      var diff = r.beDiffMo;
+      var dir = diff > 0.005 ? 'above' : (diff < -0.005 ? 'below' : 'right at');
+      el.beSub.textContent = 'Your stack is ' + fmt0.format(r.stackMonthly) + '/mo — ' + fmt0.format(Math.abs(diff)) + '/mo ' + dir + ' break-even' + (r.billing === 'annual' ? ' (' + fmt2.format(r.bePlan.monthly) + '/mo billed annually)' : '') + '.';
+      if (diff > 0.005) {
+        el.beTag.className = 'tag tag-best';
+        el.beTag.textContent = (r.bePlan.id === 'starter' ? 'Starter' : 'Unlimited') + ' pays for itself at your spend';
+      } else if (diff < -0.005) {
+        el.beTag.className = 'tag tag-quiet';
+        el.beTag.textContent = 'Below break-even — keep your stack';
+      } else {
+        el.beTag.className = 'tag tag-quiet';
+        el.beTag.textContent = 'Exactly at break-even';
+      }
+
+      // chart
+      var maxCost = Math.max(r.stackMonthly, r.starter.monthly, r.unlimited.monthly, 1);
+      var chartHtml = '';
+      r.plans.forEach(function (x) {
+        var isBest = x.id === r.bestId;
+        var isBase = x.id === 'keep';
+        var w = x.monthly > 0 ? Math.max(2, (x.monthly / maxCost) * 100) : 0;
+        var tags = '';
+        if (isBest) tags += ' <span class="tag tag-best">Best fit</span>';
+        if (isBase) tags += ' <span class="tag tag-quiet">Current</span>';
+        if (x.id === 'starter' && !x.eligible) tags += ' <span class="tag tag-warn">Over 3 sub-accounts</span>';
+        var rowCls = 'bar-row' + (isBest ? ' is-best' : (isBase ? ' is-ls' : ''));
+        chartHtml += '<div class="' + rowCls + '">'
+          + '<div class="bar-head"><span class="bar-name">' + esc(x.name) + tags + '</span>'
+          + '<span class="bar-val">' + fmt0.format(x.monthly) + '<span class="quiet small"> /mo</span></span></div>'
+          + '<div class="bar-track"><div class="bar-fill" style="width:' + w.toFixed(1) + '%"></div></div>'
+          + '</div>';
+      });
+      el.chart.innerHTML = chartHtml;
+
+      // detailed comparison table
+      var tableHtml = '';
+      r.plans.forEach(function (x) {
+        var isBest = x.id === r.bestId;
+        var isBase = x.id === 'keep';
+        var tags = '';
+        if (isBest) tags += ' <span class="tag tag-best">Best fit</span>';
+        if (isBase) tags += ' <span class="tag tag-quiet">Current</span>';
+        if (x.id === 'starter' && !x.eligible) tags += ' <span class="tag tag-warn">Needs Unlimited</span>';
+
+        var planLine = isBase ? '' : '<div class="cell-sub">' + (r.billing === 'annual' ? ('Billed annually · ' + fmt2.format(x.annual) + '/yr') : ('Billed monthly · ' + fmt2.format(x.monthly) + '/mo')) + '</div>';
+
+        var dMo = x.saveMo, dYr = x.saveYr;
+        var deltaMo, deltaYr, clsMo, clsYr;
+        if (isBase) {
+          deltaMo = '—'; deltaYr = '—'; clsMo = 'quiet'; clsYr = 'quiet';
+        } else {
+          if (Math.abs(dMo) < 0.005) { deltaMo = '$0.00'; clsMo = ''; } else if (dMo > 0) { deltaMo = '+' + fmt2.format(dMo); clsMo = 'delta-pos'; } else { deltaMo = '−' + fmt2.format(-dMo); clsMo = 'delta-neg'; }
+          if (Math.abs(dYr) < 0.005) { deltaYr = '$0.00'; clsYr = ''; } else if (dYr > 0) { deltaYr = '+' + fmt2.format(dYr); clsYr = 'delta-pos'; } else { deltaYr = '−' + fmt2.format(-dYr); clsYr = 'delta-neg'; }
+        }
+
+        tableHtml += '<tr' + (isBase ? ' class="is-baseline"' : '') + '>'
+          + '<td class="cell-platform" data-label="Option"><div class="cell-val">'
+          + '<div class="pl-name">' + esc(x.name) + tags + '</div>'
+          + '<div class="cell-sub">' + esc(x.desc) + '</div>' + planLine + '</div></td>'
+          + '<td data-label="Monthly cost"><div class="cell-val"><div class="strong">' + fmt2.format(x.monthly) + '</div></div></td>'
+          + '<td data-label="Annual cost"><div class="cell-val"><div>' + fmt2.format(x.annual) + '</div></div></td>'
+          + '<td data-label="vs your stack /mo"><div class="cell-val"><div class="' + clsMo + '">' + deltaMo + '</div></div></td>'
+          + '<td data-label="vs your stack /yr"><div class="cell-val"><div class="' + clsYr + '">' + deltaYr + '</div></div></td>'
+          + '</tr>';
+      });
+      el.tableBody.innerHTML = tableHtml;
+
+      // breakdown table
+      el.bdCount.textContent = r.toolCount + ' tool' + (r.toolCount === 1 ? '' : 's');
+      var bHtml = '';
+      if (!r.active.length) {
+        bHtml = '<tr><td colspan="4" class="cell-sub">No tools selected — tick a tool on the left to see what GoHighLevel replaces.</td></tr>';
+      } else {
+        r.active.forEach(function (t) {
+          bHtml += '<tr>'
+            + '<td class="cell-platform" data-label="Tool"><div class="cell-val">'
+            + '<div class="pl-name">' + esc(t.name) + '</div>'
+            + '<div class="cell-sub">' + esc(t.category) + '</div>'
+            + '</div></td>'
+            + '<td data-label="Monthly"><div class="cell-val"><div>' + fmt2.format(t.price) + '</div></div></td>'
+            + '<td data-label="Annual"><div class="cell-val"><div>' + fmt2.format(t.annual) + '</div></div></td>'
+            + '<td data-label="GoHighLevel equivalent"><div class="cell-val"><div>' + esc(t.replaces) + '</div></div></td>'
+            + '</tr>';
+        });
+        bHtml += '<tr class="is-total">'
+          + '<td class="cell-platform" data-label="Total"><div class="cell-val"><div class="pl-name">Total stack</div>'
+          + '<div class="cell-sub">' + r.toolCount + ' tool' + (r.toolCount === 1 ? '' : 's') + '</div></div></td>'
+          + '<td data-label="Monthly"><div class="cell-val"><div class="strong">' + fmt2.format(r.stackMonthly) + '</div></div></td>'
+          + '<td data-label="Annual"><div class="cell-val"><div class="strong">' + fmt2.format(r.stackAnnual) + '</div></div></td>'
+          + '<td data-label="GoHighLevel"><div class="cell-val"><div class="strong">Starter ' + fmt2.format(r.starter.monthly) + '/mo</div>'
+          + '<div class="cell-sub">Unlimited ' + fmt2.format(r.unlimited.monthly) + '/mo</div></div></td>'
+          + '</tr>';
+      }
+      el.breakdownBody.innerHTML = bHtml;
+
+      el.dynSummary.innerHTML = dynSentence(r);
+
+      // CSV download link
+      try {
+        if (csvUrl && typeof URL !== 'undefined' && URL.revokeObjectURL) URL.revokeObjectURL(csvUrl);
+        csvUrl = URL.createObjectURL(new Blob([buildCsv(r, state)], { type: 'text/csv;charset=utf-8' }));
+        el.csvLink.href = csvUrl;
+      } catch (e) { /* blob unavailable: link stays as-is */ }
+    }
+
+    loadState();
+    buildTools();
+    syncControls();
+    render();
+  }
+
+  window.__agencyCalc = {
+    compute: compute, buildCsv: buildCsv, dynSentence: dynSentence,
+    TOOLS: TOOLS, HL_PLANS: HL_PLANS, DEFAULTS: DEFAULTS, buildDefaultState: buildDefaultState,
+    HL_MAIN: HL_MAIN, HL_PRICING: HL_PRICING
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+</body>
+</html>
