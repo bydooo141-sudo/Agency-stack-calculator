@@ -28,7 +28,7 @@ Ten calculators, all linked from the 10-link top navigation of every page:
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | The agency stack calculator — self-contained HTML, CSS and JavaScript |
+| `index.html` | The agency stack calculator — self-contained HTML, CSS and JavaScript — plus an **Embed this calculator** builder (default client accounts/billing, live preview, 1-click `<iframe>` copy) |
 | `crm-seat-calculator.html` | CRM Seat & Contact Scaling Cost Calculator (`/crm-seat-calculator`) |
 | `agency-margin-calculator.html` | Agency Retainer & SaaS Reselling Margin Calculator (`/agency-margin-calculator`) |
 | `sms-marketing-calculator.html` | Business SMS & A2P Messaging Cost Calculator (`/sms-marketing-calculator`) |
@@ -38,12 +38,13 @@ Ten calculators, all linked from the 10-link top navigation of every page:
 | `community-platform-cost.html` | Agency & Client Community Platform Cost Calculator (`/community-platform-cost`) |
 | `reputation-software-cost.html` | Local Business Review & Reputation Software Cost Calculator (`/reputation-software-cost`) |
 | `agency-ai-chatbot-cost.html` | Website Live Chat & AI Receptionist Cost Calculator (`/agency-ai-chatbot-cost`) |
-| `vercel.json` | Clean URLs (`cleanUrls: true`), security headers and cache headers for Vercel (all 10 routes) |
+| `embed.html` | Lightweight, responsive iframe widget (`/embed`) — compact version of the Agency Stack Calculator with bottom attribution bar. Query params: `subaccounts` (alias `accounts`), `billing=monthly|annual`, and any tool id as a monthly price (`funnels`, `email`, `booking`, `forms`, `sms`, `courses`, `custom`; `0`/`off` unchecks it; `custom_name` names the custom tool). `noindex`, sends `stackfee-embed-height` postMessage for auto-resizing. |
+| `vercel.json` | Clean URLs (`cleanUrls: true`), security headers and cache headers for Vercel (all 10 routes). `/((?!embed).*)` keeps `X-Frame-Options: SAMEORIGIN`; `/embed` omits it and sends `Content-Security-Policy: frame-ancestors *` |
 | `robots.txt` | Allows all crawlers + sitemap URL |
 | `sitemap.xml` | Sitemap with all ten calculator URLs (`lastmod 2026-12-19`) |
 | `README.md` | This file |
 
-All pages share the same CSS design system (light/dark via `prefers-color-scheme`, responsive 1120px layout, sticky input card), the same 10-link wrap-around top navigation, `WebApplication` + `FAQPage` JSON-LD, a FAQ section, sources list and CSV export (`Blob` + `URL.createObjectURL`).
+All pages share the same CSS design system (light/dark via `prefers-color-scheme`, responsive 1120px layout, sticky input card), the same 10-link wrap-around top navigation, `WebApplication` + `FAQPage` JSON-LD, a FAQ section, sources list and CSV export (`Blob` + `URL.createObjectURL`). Every page's footer links to `/#embedWidget`, the embed builder on the homepage.
 
 ## What the calculators do
 

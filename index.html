@@ -311,6 +311,53 @@ footer strong { color: var(--text); font-weight: 600; }
 }
 .page-link { font-weight: 600; text-underline-offset: 2px; }
 .top .page-link { display: inline-block; margin-top: 10px; font-size: 13.5px; }
+
+/* embed builder */
+.embed-section { margin-top: 16px; }
+.embed-card { padding: 0; overflow: hidden; }
+.embed-card > summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px;
+  padding: 14px 16px; min-height: 60px;
+}
+.embed-card > summary::-webkit-details-marker { display: none; }
+.embed-card > summary:focus-visible { outline: 2px solid var(--key); outline-offset: -3px; border-radius: var(--r); }
+.embed-ico {
+  flex: 0 0 auto; width: 42px; height: 42px; border-radius: 12px; background: var(--key); color: var(--on-key);
+  display: flex; align-items: center; justify-content: center;
+  font: 700 13px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: -0.04em;
+}
+.embed-sum { flex: 1 1 auto; min-width: 0; display: grid; gap: 2px; }
+.embed-sum strong { font-size: 15px; letter-spacing: -0.01em; }
+.embed-sum span { font-size: 13px; color: var(--quiet); line-height: 1.4; }
+.embed-chev {
+  flex: 0 0 auto; width: 9px; height: 9px; margin: 0 4px 3px 0;
+  border-right: 2px solid var(--quiet); border-bottom: 2px solid var(--quiet);
+  transform: rotate(45deg); transition: transform 160ms ease-out;
+}
+.embed-card[open] .embed-chev { transform: rotate(-135deg); margin: 3px 4px 0 0; }
+.embed-body { padding: 2px 16px 16px; display: grid; gap: 12px; }
+@media (min-width: 900px) {
+  .embed-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: start; }
+  .embed-codewrap { grid-column: 1 / -1; }
+}
+.embed-controls { display: grid; gap: 10px; align-content: start; }
+.embed-opt { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.embed-opt label { font-size: 14px; font-weight: 600; }
+.embed-opt .num-wrap input { width: 86px; }
+.embed-opt .sel.embed-sel { width: auto; min-width: 158px; padding: 0 28px 0 12px; }
+.embed-check { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; color: var(--quiet); line-height: 1.45; cursor: pointer; }
+.embed-check input { width: 18px; height: 18px; margin: 1px 0 0; accent-color: var(--key); flex: 0 0 auto; }
+.embed-controls .btn { justify-self: start; }
+.embed-copied { font-size: 13px; color: var(--good); min-height: 18px; }
+.embed-preview { background: var(--fill); border-radius: var(--r-sm); padding: 8px; min-width: 0; }
+.embed-preview-cap { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: var(--quiet); margin: 2px 4px 8px; }
+.embed-preview iframe { display: block; width: 100%; border: 0; border-radius: 10px; background: transparent; }
+.embed-codewrap { min-width: 0; }
+.embed-code {
+  margin: 0; padding: 12px 14px; background: var(--fill); border-radius: var(--r-sm); color: var(--text);
+  font: 500 12px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  white-space: pre-wrap; word-break: break-word; overflow-x: auto;
+}
 </style>
 </head>
 <body>
@@ -447,6 +494,44 @@ footer strong { color: var(--text); font-weight: 600; }
     </div>
   </div>
 
+  <section class="embed-section" aria-label="Embed this calculator">
+    <details class="card embed-card" id="embedWidget">
+      <summary>
+        <span class="embed-ico" aria-hidden="true">&lt;/&gt;</span>
+        <span class="embed-sum">
+          <strong>Embed this calculator on your site</strong>
+          <span>Free iframe widget · customize client accounts &amp; billing · copy one line of code.</span>
+        </span>
+        <span class="embed-chev" aria-hidden="true"></span>
+      </summary>
+      <div class="embed-body">
+        <div class="embed-controls">
+          <div class="embed-opt">
+            <label for="embedSubs">Default client accounts</label>
+            <span class="num-wrap"><input id="embedSubs" type="number" inputmode="numeric" min="0" max="50" step="1" value="1" aria-label="Default client sub-accounts for the embed widget"><span class="suffix">accts</span></span>
+          </div>
+          <div class="embed-opt">
+            <label for="embedBilling">Default GoHighLevel billing</label>
+            <select id="embedBilling" class="sel embed-sel">
+              <option value="monthly" selected>Monthly · $97 / $297</option>
+              <option value="annual">Annual · 2 months free</option>
+            </select>
+          </div>
+          <label class="embed-check"><input type="checkbox" id="embedAutoResize" checked> <span>Auto-resize to fit content (adds a 1-line script)</span></label>
+          <button class="btn btn-key" id="embedCopy" type="button">Copy iframe code</button>
+          <span class="embed-copied" id="embedCopied" role="status" aria-live="polite"></span>
+        </div>
+        <div class="embed-preview">
+          <div class="embed-preview-cap"><span>Live preview</span><span>Works at 320px+ width</span></div>
+          <iframe id="embedPreview" title="Embed widget preview" src="https://agency-stack-calculator.vercel.app/embed?subaccounts=1&amp;billing=monthly" height="640" loading="lazy"></iframe>
+        </div>
+        <div class="embed-codewrap">
+          <pre class="embed-code"><code id="embedCode"></code></pre>
+        </div>
+      </div>
+    </details>
+  </section>
+
   <section class="prose" aria-labelledby="whyTitle">
     <h2 id="whyTitle">What consolidating your stack into GoHighLevel saves</h2>
     <p id="dynSummary">Tick the tools your business pays for to see your monthly and annual total — then compare it with GoHighLevel Starter ($97/mo) and Unlimited ($297/mo).</p>
@@ -581,6 +666,7 @@ footer strong { color: var(--text); font-weight: 600; }
   <footer>
     <p><strong>Affiliate disclosure:</strong> Some links on this page are affiliate links, including the GoHighLevel links. If you sign up through them, we may earn a commission at no extra cost to you. The comparison is calculated from the published list prices shown and is not influenced by commissions.</p>
     <p><strong>Prices verified December 2026.</strong> Rates are USD list prices based on each provider's official pricing page and documentation. They exclude taxes, annual discounts on competitor tools, usage fees, optional add-ons and currency conversion. Providers can change pricing at any time — confirm on the official page before signing up. This calculator is for information only and is not financial, tax or legal advice. Independent tool; not endorsed by any provider listed.</p>
+    <p><a href="#embedWidget">Embed a calculator on your site (free iframe widget) →</a></p>
   </footer>
 
 </div>
@@ -1142,6 +1228,113 @@ footer strong { color: var(--text); font-weight: 600; }
   } else {
     init();
   }
+})();
+</script>
+<script>
+(function () {
+  'use strict';
+
+  var EMBED_BASE = 'https://agency-stack-calculator.vercel.app/embed';
+  var IFRAME_ID = 'stackfee-agency-stack';
+
+  var widget = document.getElementById('embedWidget');
+  var subsIn = document.getElementById('embedSubs');
+  var billingSel = document.getElementById('embedBilling');
+  var autoResize = document.getElementById('embedAutoResize');
+  var preview = document.getElementById('embedPreview');
+  var codeEl = document.getElementById('embedCode');
+  var copyBtn = document.getElementById('embedCopy');
+  var copiedEl = document.getElementById('embedCopied');
+  if (!widget || !subsIn || !billingSel || !codeEl || !preview || !copyBtn) return;
+
+  function subsValue() {
+    var v = parseFloat(subsIn.value);
+    if (!Number.isFinite(v)) return 1;
+    return Math.min(50, Math.max(0, Math.round(v)));
+  }
+  function billingValue() { return billingSel.value === 'annual' ? 'annual' : 'monthly'; }
+  function embedUrl() {
+    return EMBED_BASE + '?subaccounts=' + subsValue() + '&billing=' + billingValue();
+  }
+  function snippet() {
+    var ifr = '<iframe id="' + IFRAME_ID + '" src="' + embedUrl() + '" title="Agency Marketing Stack Cost Calculator — StackFee" style="width:100%;max-width:100%;border:0;height:680px" loading="lazy"></iframe>';
+    if (!autoResize || !autoResize.checked) return ifr;
+    return ifr + '\n' + '<script>addEventListener("message",function(e){var f=document.getElementById("' + IFRAME_ID + '");if(f&&e.source===f.contentWindow&&e.data&&e.data.type==="stackfee-embed-height")f.style.height=e.data.height+"px"});<\/script>';
+  }
+
+  var previewTimer = null;
+  var copyTimer = null;
+
+  function refreshCode() { codeEl.textContent = snippet(); }
+  function refreshPreview() {
+    var url = embedUrl();
+    if (preview.getAttribute('src') !== url) preview.setAttribute('src', url);
+  }
+  function schedulePreview() {
+    clearTimeout(previewTimer);
+    previewTimer = setTimeout(refreshPreview, 350);
+  }
+  function updateAll() {
+    refreshCode();
+    schedulePreview();
+  }
+
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-9999px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    var ok = false;
+    try {
+      ta.select();
+      ok = document.execCommand('copy');
+    } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(function () { return true; }, function () { return fallbackCopy(text); });
+    }
+    return Promise.resolve(fallbackCopy(text));
+  }
+  function showCopied(ok) {
+    copyBtn.textContent = ok ? 'Copied ✓' : 'Copy failed';
+    copiedEl.textContent = ok ? 'Copied! Paste the code into your site.' : 'Copy failed — select the code above and copy it manually.';
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(function () {
+      copyBtn.textContent = 'Copy iframe code';
+      copiedEl.textContent = '';
+    }, 2400);
+  }
+
+  copyBtn.addEventListener('click', function () {
+    copyText(snippet()).then(showCopied);
+  });
+  subsIn.addEventListener('input', updateAll);
+  billingSel.addEventListener('change', updateAll);
+  subsIn.addEventListener('blur', function () { subsIn.value = String(subsValue()); refreshCode(); refreshPreview(); });
+  if (autoResize) autoResize.addEventListener('change', refreshCode);
+
+  // The preview iframe reports its content height — mirror the auto-resize snippet behaviour.
+  window.addEventListener('message', function (e) {
+    if (!e.data || e.data.type !== 'stackfee-embed-height' || !e.data.height) return;
+    if (preview.contentWindow && e.source === preview.contentWindow) {
+      preview.style.height = Math.max(320, Math.min(2400, Math.ceil(e.data.height))) + 'px';
+    }
+  });
+
+  // Footer links from other pages land on /#embedWidget — open the builder.
+  if (location.hash === '#embedWidget') {
+    widget.open = true;
+    try { widget.scrollIntoView(); } catch (e) { /* ignore */ }
+  }
+
+  refreshCode();
+  refreshPreview();
 })();
 </script>
 </body>
