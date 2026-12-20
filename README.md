@@ -28,7 +28,7 @@ Ten calculators, all linked from the 10-link top navigation of every page:
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | The agency stack calculator — self-contained HTML, CSS and JavaScript — plus an **Embed this calculator** builder (default client accounts/billing, live preview, 1-click `<iframe>` copy) |
+| `index.html` | The agency stack calculator — self-contained HTML, CSS and JavaScript — plus an **Embed this calculator** builder (default client accounts/billing, live preview, 1-click `<iframe>` copy **plus a plain HTML attribution backlink** for the host page) |
 | `crm-seat-calculator.html` | CRM Seat & Contact Scaling Cost Calculator (`/crm-seat-calculator`) |
 | `agency-margin-calculator.html` | Agency Retainer & SaaS Reselling Margin Calculator (`/agency-margin-calculator`) |
 | `sms-marketing-calculator.html` | Business SMS & A2P Messaging Cost Calculator (`/sms-marketing-calculator`) |
@@ -40,11 +40,12 @@ Ten calculators, all linked from the 10-link top navigation of every page:
 | `agency-ai-chatbot-cost.html` | Website Live Chat & AI Receptionist Cost Calculator (`/agency-ai-chatbot-cost`) |
 | `embed.html` | Lightweight, responsive iframe widget (`/embed`) — compact version of the Agency Stack Calculator with bottom attribution bar. Query params: `subaccounts` (alias `accounts`), `billing=monthly|annual`, and any tool id as a monthly price (`funnels`, `email`, `booking`, `forms`, `sms`, `courses`, `custom`; `0`/`off` unchecks it; `custom_name` names the custom tool). `noindex`, sends `stackfee-embed-height` postMessage for auto-resizing. |
 | `vercel.json` | Clean URLs (`cleanUrls: true`), security headers and cache headers for Vercel (all 10 routes). `/((?!embed).*)` keeps `X-Frame-Options: SAMEORIGIN`; `/embed` omits it and sends `Content-Security-Policy: frame-ancestors *` |
+| `scripts/prerender.py` | Pre-renders the default calculation results into the static HTML of all 10 pages (QuickJS + DOM stub; `--check` verifies the static HTML matches what JS computes on load) |
 | `robots.txt` | Allows all crawlers + sitemap URL |
 | `sitemap.xml` | Sitemap with all ten calculator URLs (`lastmod 2026-12-19`) |
 | `README.md` | This file |
 
-All pages share the same CSS design system (light/dark via `prefers-color-scheme`, responsive 1120px layout, sticky input card), the same 10-link wrap-around top navigation, `WebApplication` + `FAQPage` JSON-LD, a FAQ section, sources list and CSV export (`Blob` + `URL.createObjectURL`). Every page's footer links to `/#embedWidget`, the embed builder on the homepage.
+All pages share the same CSS design system (light/dark via `prefers-color-scheme`, responsive 1120px layout, sticky input card), the same 10-link wrap-around top navigation, `WebApplication` + `FAQPage` JSON-LD, a FAQ section, sources list and CSV export (`Blob` + `URL.createObjectURL`). Every page's footer links to `/#embedWidget`, the embed builder on the homepage. The copied embed snippet contains the `<iframe>` plus an external attribution line (`<p>… by <a href="https://agency-stack-calculator.vercel.app/?utm_source=embed" target="_blank" rel="noopener">StackFee</a></p>`) that sits outside the iframe on the host page. Default KPI values, tables and charts are pre-rendered into the static HTML by `scripts/prerender.py`.
 
 ## What the calculators do
 

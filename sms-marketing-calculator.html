@@ -413,22 +413,22 @@ footer strong { color: var(--text); font-weight: 600; }
 
       <section class="summaries" aria-label="Results summary">
         <div class="card summary summary-main">
-          <div class="cap" id="mainCap">Lowest monthly cost · Twilio</div>
-          <div class="big"><span id="mainBig">$40</span><span class="unit">/mo</span></div>
-          <div class="sub" id="mainSub">—</div>
-          <div><span class="tag tag-best" id="mainTag">—</span></div>
+          <div class="cap" id="mainCap">Lowest monthly cost · Twilio · pay as you go</div>
+          <div class="big"><span id="mainBig">$40.45</span><span class="unit">/mo</span></div>
+          <div class="sub" id="mainSub">= $485.40/yr · plan $0.00 + messaging $37.80 + number/A2P $2.65</div>
+          <div><span class="tag tag-best" id="mainTag">3,000 segments · 5,000 contacts · local 10DLC · monthly billing</span></div>
         </div>
         <div class="card summary">
           <div class="cap">GoHighLevel · $97 base + LC Phone usage</div>
-          <div class="big"><span id="ghlBig">$135</span><span class="unit">/mo</span></div>
-          <div class="sub" id="ghlSub">—</div>
-          <div><span class="tag tag-quiet" id="ghlTag">—</span></div>
+          <div class="big"><span id="ghlBig">$134.96</span><span class="unit">/mo</span></div>
+          <div class="sub" id="ghlSub">$97 Starter plan + $35.31 LC Phone usage + $2.65 number/A2P — $94.51/mo more than Twilio. Includes CRM, funnels &amp; unlimited contacts.</div>
+          <div><span class="tag tag-quiet" id="ghlTag">All-in-one: SMS + CRM + automation</span></div>
         </div>
         <div class="card summary">
           <div class="cap">Effective cost per SMS segment</div>
           <div class="big"><span id="epsBig">$0.0135</span></div>
-          <div class="sub" id="epsSub">—</div>
-          <div><span class="tag tag-quiet" id="epsTag">—</span></div>
+          <div class="sub" id="epsSub">Twilio all-in ÷ 3,000 segments = plan, messaging, number, carrier and A2P fees. Raw per-segment rates: Twilio $0.0083 + carrier, GoHighLevel $0.00747 + carrier.</div>
+          <div><span class="tag tag-quiet" id="epsTag">Per SMS segment · Twilio</span></div>
         </div>
       </section>
 
@@ -437,7 +437,7 @@ footer strong { color: var(--text); font-weight: 600; }
           <h2 class="card-title" id="chartTitle">Monthly cost at your volume</h2>
           <span class="quiet small">cheapest plan per provider</span>
         </div>
-        <div id="chart" class="chart"></div>
+        <div id="chart" class="chart"><div class="bar-row"><div class="bar-head"><span class="bar-name">SimpleTexting</span><span class="bar-val">$126.50<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:63.2%"></div></div><div class="bar-sub">plan $109.00 + messaging $0.00 + number/A2P $17.50 · $1,518.00/yr</div></div><div class="bar-row"><div class="bar-head"><span class="bar-name">SlickText</span><span class="bar-val">$151.60<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:75.8%"></div></div><div class="bar-sub">plan $129.00 + messaging $0.00 + number/A2P $22.60 · $1,819.20/yr</div></div><div class="bar-row"><div class="bar-head"><span class="bar-name">EZ Texting <span class="tag tag-quiet">Scale plan</span></span><span class="bar-val">$200<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><div class="bar-sub">plan $125.00 + messaging $75.00 + number/A2P $0.00 · $2,400.00/yr</div></div><div class="bar-row is-best"><div class="bar-head"><span class="bar-name">Twilio <span class="tag tag-best">Lowest cost</span></span><span class="bar-val">$40.45<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:20.2%"></div></div><div class="bar-sub">plan $0.00 + messaging $37.80 + number/A2P $2.65 · $485.40/yr</div></div><div class="bar-row is-ls"><div class="bar-head"><span class="bar-name">GoHighLevel <span class="tag tag-quiet">All-in-one</span></span><span class="bar-val">$134.96<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:67.5%"></div></div><div class="bar-sub">plan $97.00 + messaging $35.31 + number/A2P $2.65 · $1,619.52/yr</div></div></div>
         <p class="hint">Lower is cheaper. Each bar is the cheapest plan for your segment volume (and list size for EZ Texting), with the selected number type and billing mode, including overage, number fees, carrier pass-through and A2P campaign fees.</p>
       </section>
 
@@ -457,9 +457,9 @@ footer strong { color: var(--text); font-weight: 600; }
               <th scope="col">Annual total</th>
             </tr>
           </thead>
-          <tbody id="tableBody"></tbody>
+          <tbody id="tableBody"><tr><td class="cell-platform" data-label="Option"><div class="cell-val"><div class="pl-name">SimpleTexting 3000 credits</div><div class="cell-sub">Credit plan · 3000 credits included · local number $10/mo</div></div></td><td data-label="Platform fee"><div class="cell-val"><div>$109.00</div><div class="cell-sub">3,000 credits · monthly plan</div></div></td><td data-label="Messaging"><div class="cell-val"><div>$0.00</div><div class="cell-sub">all within 3,000 credits</div></div></td><td data-label="Number &amp; A2P fees"><div class="cell-val"><div>$17.50</div><div class="cell-sub">local number $10 + carrier $0.0025 × 3,000</div></div></td><td data-label="Monthly total"><div class="cell-val"><div class="strong">$126.50</div></div></td><td data-label="Annual total"><div class="cell-val"><div>$1,518.00</div></div></td></tr><tr><td class="cell-platform" data-label="Option"><div class="cell-val"><div class="pl-name">SlickText 3500 credits</div><div class="cell-sub">Credit plan · 3500 credits · toll-free number included · 10DLC local $10/mo</div></div></td><td data-label="Platform fee"><div class="cell-val"><div>$129.00</div><div class="cell-sub">3,500 credits · monthly plan</div></div></td><td data-label="Messaging"><div class="cell-val"><div>$0.00</div><div class="cell-sub">all within 3,500 credits (no overage)</div></div></td><td data-label="Number &amp; A2P fees"><div class="cell-val"><div>$22.60</div><div class="cell-sub">10DLC number $10 + carrier $0.0042 × 3,000</div></div></td><td data-label="Monthly total"><div class="cell-val"><div class="strong">$151.60</div></div></td><td data-label="Annual total"><div class="cell-val"><div>$1,819.20</div></div></td></tr><tr><td class="cell-platform" data-label="Option"><div class="cell-val"><div class="pl-name">EZ Texting Scale <span class="tag tag-quiet">Scale plan</span></div><div class="cell-sub">Recommended for up to 50000 contacts · 500 credits included</div></div></td><td data-label="Platform fee"><div class="cell-val"><div>$125.00</div><div class="cell-sub">Scale · monthly</div></div></td><td data-label="Messaging"><div class="cell-val"><div>$75.00</div><div class="cell-sub">2,500 extra credits × 3¢</div></div></td><td data-label="Number &amp; A2P fees"><div class="cell-val"><div>$0.00</div><div class="cell-sub">number included · telecom fee waived</div></div></td><td data-label="Monthly total"><div class="cell-val"><div class="strong">$200.00</div></div></td><td data-label="Annual total"><div class="cell-val"><div>$2,400.00</div></div></td></tr><tr class="is-baseline"><td class="cell-platform" data-label="Option"><div class="cell-val"><div class="pl-name">Twilio · pay as you go <span class="tag tag-best">Lowest cost</span> <span class="tag tag-quiet">Pay as you go</span></div><div class="cell-sub">No platform fee · $0.0083 per SMS segment + carrier fees · bring your own software</div></div></td><td data-label="Platform fee"><div class="cell-val"><div>$0.00</div><div class="cell-sub">no platform fee — pay as you go</div></div></td><td data-label="Messaging"><div class="cell-val"><div>$37.80</div><div class="cell-sub">3,000 × ($0.0083 + $0.0043 carrier)</div></div></td><td data-label="Number &amp; A2P fees"><div class="cell-val"><div>$2.65</div><div class="cell-sub">local number $1.15 + A2P campaign $1.50</div></div></td><td data-label="Monthly total"><div class="cell-val"><div class="strong">$40.45</div></div></td><td data-label="Annual total"><div class="cell-val"><div>$485.40</div></div></td></tr><tr><td class="cell-platform" data-label="Option"><div class="cell-val"><div class="pl-name">GoHighLevel Starter + LC Phone <span class="tag tag-quiet">All-in-one: CRM + SMS</span></div><div class="cell-sub">Starter $97/mo · LC Phone $0.00747/segment + carrier fees · CRM, funnels &amp; unlimited contacts included</div></div></td><td data-label="Platform fee"><div class="cell-val"><div>$97.00</div><div class="cell-sub">Starter · $97/mo</div></div></td><td data-label="Messaging"><div class="cell-val"><div>$35.31</div><div class="cell-sub">3,000 × ($0.00747 + $0.0043 carrier)</div></div></td><td data-label="Number &amp; A2P fees"><div class="cell-val"><div>$2.65</div><div class="cell-sub">local number $1.15 + A2P campaign $1.50</div></div></td><td data-label="Monthly total"><div class="cell-val"><div class="strong">$134.96</div></div></td><td data-label="Annual total"><div class="cell-val"><div>$1,619.52</div></div></td></tr></tbody>
         </table>
-        <p class="hint" id="tableNote">For 3,000 segments a month to 5,000 contacts.</p>
+        <p class="hint" id="tableNote">For 3,000 segments a month to 5,000 contacts, local 10DLC number, monthly billing. Twilio and GoHighLevel exclude one-time A2P 10DLC registration ($19.50 for Low-volume mixed). EZ Texting bundled credit discounts at checkout are not included.</p>
       </section>
 
       <section class="card cta-card" aria-labelledby="ctaTitle">
@@ -479,7 +479,7 @@ footer strong { color: var(--text); font-weight: 600; }
 
   <section class="prose" aria-labelledby="howTitle">
     <h2 id="howTitle">How business SMS pricing works in 2026</h2>
-    <p id="dynSummary">Enter your monthly segments and contacts to see what each SMS provider costs at your volume.</p>
+    <p id="dynSummary">At <strong>3,000 segments a month</strong> to <strong>5,000 contacts</strong> (local 10DLC number, monthly billing), the lowest recurring cost is <strong>Twilio · pay as you go</strong> at <strong>$40.45/mo</strong> ($485.40/yr). The others: SimpleTexting $126.50/mo, GoHighLevel $134.96/mo, SlickText $151.60/mo, EZ Texting $200/mo. Twilio and GoHighLevel also charge one-time A2P 10DLC registration of $19.50 (Low-volume mixed) when you register. The lowest option costs <strong>$0.0135 per segment</strong> all-in.</p>
     <p>Every business texting bill comes from the same parts: a <strong>plan or platform fee</strong>, <strong>message segments</strong>, a <strong>sending number</strong>, <strong>carrier pass-through fees</strong> and — for US local 10-digit numbers — <strong>A2P 10DLC registration</strong>. Providers package those parts differently. <strong>SimpleTexting</strong> and <strong>SlickText</strong> sell monthly credit buckets ($29–$939) where 1 credit = one 160-character SMS segment; SimpleTexting charges overage per extra credit, while SlickText makes you move to a bigger plan. <strong>EZ Texting</strong> sells plans by list size that each include 500 credits, then bills extra credits at $0.03–$0.04 each. <strong>Twilio</strong> is pay-as-you-go: no platform fee, $0.0083 per SMS segment plus carrier fees, and you bring your own software. <strong>GoHighLevel</strong> is a $97/mo all-in-one platform whose LC Phone system bills calls and texts at Twilio's rates (10% off SMS at $0.00747 per segment) as pass-through usage.</p>
     <p>Volume is what moves the answer. At small volumes the credit plans are simple and predictable; at large volumes Twilio's raw per-segment price usually wins on cost alone, while GoHighLevel spreads its $97 platform fee across SMS plus the CRM, funnels, email and workflows it replaces. Use the calculator to compare the all-in total for your segment count — including number and registration fees — before you pick.</p>
   </section>

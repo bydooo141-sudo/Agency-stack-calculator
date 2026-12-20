@@ -390,7 +390,7 @@ footer strong { color: var(--text); font-weight: 600; }
         <span class="total-pill"><strong id="inputTotal">$345</strong>/mo</span>
       </div>
 
-      <div id="toolsList" class="tools"></div>
+      <div id="toolsList" class="tools"><div class="tool" data-tool="funnels"><div class="tool-head"><input type="checkbox" class="chk" id="on-funnels" checked aria-label="Include Funnels &amp; landing pages in my stack"><label class="cat" for="on-funnels">Funnels &amp; landing pages</label></div><div class="tool-body"><select class="sel" id="sel-funnels" aria-label="Funnels &amp; landing pages plan"><option value="0" selected>ClickFunnels Launch — $97/mo</option><option value="1">ClickFunnels Scale — $197/mo</option><option value="2">ClickFunnels Optimize — $297/mo</option></select><div class="num-wrap mini"><span class="aff">$</span><input id="price-funnels" type="number" inputmode="decimal" min="0" max="100000" step="any" value="97" aria-label="Funnels &amp; landing pages monthly price in US dollars"><span class="suffix">/mo</span></div></div></div><div class="tool" data-tool="email"><div class="tool-head"><input type="checkbox" class="chk" id="on-email" checked aria-label="Include Email marketing &amp; CRM in my stack"><label class="cat" for="on-email">Email marketing &amp; CRM</label></div><div class="tool-body"><select class="sel" id="sel-email" aria-label="Email marketing &amp; CRM plan"><option value="0">ActiveCampaign Starter — $19/mo</option><option value="1" selected>ActiveCampaign Plus — $59/mo</option><option value="2">ActiveCampaign Pro — $99/mo</option><option value="3">HubSpot Starter — $20/mo</option></select><div class="num-wrap mini"><span class="aff">$</span><input id="price-email" type="number" inputmode="decimal" min="0" max="100000" step="any" value="59" aria-label="Email marketing &amp; CRM monthly price in US dollars"><span class="suffix">/mo</span></div></div></div><div class="tool" data-tool="booking"><div class="tool-head"><input type="checkbox" class="chk" id="on-booking" checked aria-label="Include Booking &amp; scheduling in my stack"><label class="cat" for="on-booking">Booking &amp; scheduling</label></div><div class="tool-body"><select class="sel" id="sel-booking" aria-label="Booking &amp; scheduling plan"><option value="0" selected>Calendly Standard — $12/mo</option><option value="1">Calendly Teams — $20/mo</option><option value="2">Calendly Standard Plus — $24/mo</option></select><div class="num-wrap mini"><span class="aff">$</span><input id="price-booking" type="number" inputmode="decimal" min="0" max="100000" step="any" value="12" aria-label="Booking &amp; scheduling monthly price in US dollars"><span class="suffix">/mo</span></div></div></div><div class="tool" data-tool="forms"><div class="tool-head"><input type="checkbox" class="chk" id="on-forms" checked aria-label="Include Forms &amp; surveys in my stack"><label class="cat" for="on-forms">Forms &amp; surveys</label></div><div class="tool-body"><select class="sel" id="sel-forms" aria-label="Forms &amp; surveys plan"><option value="0" selected>Typeform Basic — $39/mo</option><option value="1">Typeform Plus — $79/mo</option><option value="2">Typeform Business — $129/mo</option></select><div class="num-wrap mini"><span class="aff">$</span><input id="price-forms" type="number" inputmode="decimal" min="0" max="100000" step="any" value="39" aria-label="Forms &amp; surveys monthly price in US dollars"><span class="suffix">/mo</span></div></div></div><div class="tool" data-tool="sms"><div class="tool-head"><input type="checkbox" class="chk" id="on-sms" checked aria-label="Include SMS &amp; automations in my stack"><label class="cat" for="on-sms">SMS &amp; automations</label></div><div class="tool-body"><select class="sel" id="sel-sms" aria-label="SMS &amp; automations plan"><option value="0">SimpleTexting 500 credits — $29/mo</option><option value="1" selected>SimpleTexting 1,000 credits — $49/mo</option><option value="2">SimpleTexting 2,000 credits — $79/mo</option></select><div class="num-wrap mini"><span class="aff">$</span><input id="price-sms" type="number" inputmode="decimal" min="0" max="100000" step="any" value="49" aria-label="SMS &amp; automations monthly price in US dollars"><span class="suffix">/mo</span></div></div></div><div class="tool" data-tool="courses"><div class="tool-head"><input type="checkbox" class="chk" id="on-courses" checked aria-label="Include Courses &amp; community in my stack"><label class="cat" for="on-courses">Courses &amp; community</label></div><div class="tool-body"><select class="sel" id="sel-courses" aria-label="Courses &amp; community plan"><option value="0" selected>Circle Professional — $89/mo</option><option value="1">Kajabi Basic — $179/mo</option><option value="2">Kajabi Growth — $249/mo</option></select><div class="num-wrap mini"><span class="aff">$</span><input id="price-courses" type="number" inputmode="decimal" min="0" max="100000" step="any" value="89" aria-label="Courses &amp; community monthly price in US dollars"><span class="suffix">/mo</span></div></div></div><div class="tool is-off" data-tool="custom"><div class="tool-head"><input type="checkbox" class="chk" id="on-custom" aria-label="Include Other tool in my stack"><label class="cat" for="on-custom">Other tool</label></div><div class="tool-body"><input type="text" class="txt" id="name-custom" maxlength="40" value="Other tool" placeholder="Tool name" aria-label="Name of other tool"><div class="num-wrap mini"><span class="aff">$</span><input id="price-custom" type="number" inputmode="decimal" min="0" max="100000" step="any" value="0" aria-label="Other tool monthly price in US dollars"><span class="suffix">/mo</span></div></div></div></div>
 
       <div class="field">
         <div class="field-head">
@@ -417,18 +417,18 @@ footer strong { color: var(--text); font-weight: 600; }
         <div class="card summary summary-main">
           <div class="cap" id="mainCap">Savings with GoHighLevel Starter</div>
           <div class="big"><span id="mainBig">$248</span><span class="unit" id="mainUnit">/mo</span></div>
-          <div class="sub" id="mainSub">—</div>
+          <div class="sub" id="mainSub">= $2,976/yr vs your $345/mo stack (GoHighLevel Starter is $97.00/mo)</div>
         </div>
         <div class="card summary">
           <div class="cap">Your current stack</div>
           <div class="big"><span id="stackBig">$345</span><span class="unit">/mo</span></div>
-          <div class="sub" id="stackSub">—</div>
+          <div class="sub" id="stackSub">$4,140/yr · 6 tools</div>
         </div>
         <div class="card summary">
           <div class="cap" id="beCap">Break-even vs Starter</div>
           <div class="big"><span id="beBig">$97</span><span class="unit">/mo</span></div>
-          <div class="sub" id="beSub">—</div>
-          <div><span class="tag tag-quiet" id="beTag">—</span></div>
+          <div class="sub" id="beSub">Your stack is $345/mo — $248/mo above break-even.</div>
+          <div><span class="tag tag-best" id="beTag">Starter pays for itself at your spend</span></div>
         </div>
       </section>
 
@@ -437,7 +437,7 @@ footer strong { color: var(--text); font-weight: 600; }
           <h2 class="card-title" id="chartTitle">Monthly cost comparison</h2>
           <span class="quiet small">your stack vs GoHighLevel</span>
         </div>
-        <div id="chart" class="chart"></div>
+        <div id="chart" class="chart"><div class="bar-row is-ls"><div class="bar-head"><span class="bar-name">Your current stack <span class="tag tag-quiet">Current</span></span><span class="bar-val">$345<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div></div><div class="bar-row is-best"><div class="bar-head"><span class="bar-name">GoHighLevel Starter <span class="tag tag-best">Best fit</span></span><span class="bar-val">$97<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:28.1%"></div></div></div><div class="bar-row"><div class="bar-head"><span class="bar-name">GoHighLevel Unlimited</span><span class="bar-val">$297<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:86.1%"></div></div></div></div>
         <p class="hint">Lower is cheaper. GoHighLevel Starter pays for itself once the tools it replaces cost more than $97/mo (or $80.83/mo billed annually); Unlimited breaks even at $297/mo — or immediately if you manage more than 3 client accounts.</p>
       </section>
 
@@ -456,7 +456,7 @@ footer strong { color: var(--text); font-weight: 600; }
               <th scope="col">vs your stack /yr</th>
             </tr>
           </thead>
-          <tbody id="tableBody"></tbody>
+          <tbody id="tableBody"><tr class="is-baseline"><td class="cell-platform" data-label="Option"><div class="cell-val"><div class="pl-name">Your current stack <span class="tag tag-quiet">Current</span></div><div class="cell-sub">6 tools at your current vendors</div></div></td><td data-label="Monthly cost"><div class="cell-val"><div class="strong">$345.00</div></div></td><td data-label="Annual cost"><div class="cell-val"><div>$4,140.00</div></div></td><td data-label="vs your stack /mo"><div class="cell-val"><div class="quiet">—</div></div></td><td data-label="vs your stack /yr"><div class="cell-val"><div class="quiet">—</div></div></td></tr><tr><td class="cell-platform" data-label="Option"><div class="cell-val"><div class="pl-name">GoHighLevel Starter <span class="tag tag-best">Best fit</span></div><div class="cell-sub">All core features · up to 3 sub-accounts</div><div class="cell-sub">Billed monthly · $97.00/mo</div></div></td><td data-label="Monthly cost"><div class="cell-val"><div class="strong">$97.00</div></div></td><td data-label="Annual cost"><div class="cell-val"><div>$1,164.00</div></div></td><td data-label="vs your stack /mo"><div class="cell-val"><div class="delta-pos">+$248.00</div></div></td><td data-label="vs your stack /yr"><div class="cell-val"><div class="delta-pos">+$2,976.00</div></div></td></tr><tr><td class="cell-platform" data-label="Option"><div class="cell-val"><div class="pl-name">GoHighLevel Unlimited</div><div class="cell-sub">Everything in Starter · unlimited sub-accounts · API access · rebilling at cost</div><div class="cell-sub">Billed monthly · $297.00/mo</div></div></td><td data-label="Monthly cost"><div class="cell-val"><div class="strong">$297.00</div></div></td><td data-label="Annual cost"><div class="cell-val"><div>$3,564.00</div></div></td><td data-label="vs your stack /mo"><div class="cell-val"><div class="delta-pos">+$48.00</div></div></td><td data-label="vs your stack /yr"><div class="cell-val"><div class="delta-pos">+$576.00</div></div></td></tr></tbody>
         </table>
         <p class="hint">"vs your stack" shows how much you'd save (positive) or pay more (negative) compared with your current tools. For GoHighLevel, annual cost follows the billing switch above: monthly billing ×12 ($1,164 Starter / $3,564 Unlimited) or the annual price ($970 / $2,970).</p>
       </section>
@@ -464,7 +464,7 @@ footer strong { color: var(--text); font-weight: 600; }
       <section class="card" aria-labelledby="bdTitle">
         <div class="card-head">
           <h2 class="card-title" id="bdTitle">What GoHighLevel replaces</h2>
-          <span class="quiet small" id="bdCount">—</span>
+          <span class="quiet small" id="bdCount">6 tools</span>
         </div>
         <table class="cmp">
           <thead>
@@ -475,7 +475,7 @@ footer strong { color: var(--text); font-weight: 600; }
               <th scope="col">GoHighLevel equivalent</th>
             </tr>
           </thead>
-          <tbody id="breakdownBody"></tbody>
+          <tbody id="breakdownBody"><tr><td class="cell-platform" data-label="Tool"><div class="cell-val"><div class="pl-name">ClickFunnels Launch</div><div class="cell-sub">Funnels &amp; landing pages</div></div></td><td data-label="Monthly"><div class="cell-val"><div>$97.00</div></div></td><td data-label="Annual"><div class="cell-val"><div>$1,164.00</div></div></td><td data-label="GoHighLevel equivalent"><div class="cell-val"><div>Website &amp; funnel builder</div></div></td></tr><tr><td class="cell-platform" data-label="Tool"><div class="cell-val"><div class="pl-name">ActiveCampaign Plus</div><div class="cell-sub">Email marketing &amp; CRM</div></div></td><td data-label="Monthly"><div class="cell-val"><div>$59.00</div></div></td><td data-label="Annual"><div class="cell-val"><div>$708.00</div></div></td><td data-label="GoHighLevel equivalent"><div class="cell-val"><div>Email + CRM &amp; pipelines</div></div></td></tr><tr><td class="cell-platform" data-label="Tool"><div class="cell-val"><div class="pl-name">Calendly Standard</div><div class="cell-sub">Booking &amp; scheduling</div></div></td><td data-label="Monthly"><div class="cell-val"><div>$12.00</div></div></td><td data-label="Annual"><div class="cell-val"><div>$144.00</div></div></td><td data-label="GoHighLevel equivalent"><div class="cell-val"><div>Booking calendars</div></div></td></tr><tr><td class="cell-platform" data-label="Tool"><div class="cell-val"><div class="pl-name">Typeform Basic</div><div class="cell-sub">Forms &amp; surveys</div></div></td><td data-label="Monthly"><div class="cell-val"><div>$39.00</div></div></td><td data-label="Annual"><div class="cell-val"><div>$468.00</div></div></td><td data-label="GoHighLevel equivalent"><div class="cell-val"><div>Forms, surveys &amp; quizzes</div></div></td></tr><tr><td class="cell-platform" data-label="Tool"><div class="cell-val"><div class="pl-name">SimpleTexting 1,000 credits</div><div class="cell-sub">SMS &amp; automations</div></div></td><td data-label="Monthly"><div class="cell-val"><div>$49.00</div></div></td><td data-label="Annual"><div class="cell-val"><div>$588.00</div></div></td><td data-label="GoHighLevel equivalent"><div class="cell-val"><div>2-way SMS + workflow automation</div></div></td></tr><tr><td class="cell-platform" data-label="Tool"><div class="cell-val"><div class="pl-name">Circle Professional</div><div class="cell-sub">Courses &amp; community</div></div></td><td data-label="Monthly"><div class="cell-val"><div>$89.00</div></div></td><td data-label="Annual"><div class="cell-val"><div>$1,068.00</div></div></td><td data-label="GoHighLevel equivalent"><div class="cell-val"><div>Courses &amp; communities</div></div></td></tr><tr class="is-total"><td class="cell-platform" data-label="Total"><div class="cell-val"><div class="pl-name">Total stack</div><div class="cell-sub">6 tools</div></div></td><td data-label="Monthly"><div class="cell-val"><div class="strong">$345.00</div></div></td><td data-label="Annual"><div class="cell-val"><div class="strong">$4,140.00</div></div></td><td data-label="GoHighLevel"><div class="cell-val"><div class="strong">Starter $97.00/mo</div><div class="cell-sub">Unlimited $297.00/mo</div></div></td></tr></tbody>
         </table>
         <p class="hint">Every feature listed is included in both GoHighLevel Starter and Unlimited. Usage-based charges (SMS/MMS, calls, phone numbers, email sends, AI) apply on every plan.</p>
       </section>
@@ -527,7 +527,9 @@ footer strong { color: var(--text); font-weight: 600; }
           <iframe id="embedPreview" title="Embed widget preview" src="https://agency-stack-calculator.vercel.app/embed?subaccounts=1&amp;billing=monthly" height="640" loading="lazy"></iframe>
         </div>
         <div class="embed-codewrap">
-          <pre class="embed-code"><code id="embedCode"></code></pre>
+          <pre class="embed-code"><code id="embedCode">&lt;iframe id="stackfee-agency-stack" src="https://agency-stack-calculator.vercel.app/embed?subaccounts=1&amp;billing=monthly" title="Agency Marketing Stack Cost Calculator — StackFee" style="width:100%;max-width:100%;border:0;height:680px" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p style="font:12px/1.4 system-ui,sans-serif;color:#64748b;margin:6px 0 0"&gt;Agency stack cost calculator by &lt;a href="https://agency-stack-calculator.vercel.app/?utm_source=embed" target="_blank" rel="noopener"&gt;StackFee&lt;/a&gt;&lt;/p&gt;
+&lt;script&gt;addEventListener("message",function(e){var f=document.getElementById("stackfee-agency-stack");if(f&amp;&amp;e.source===f.contentWindow&amp;&amp;e.data&amp;&amp;e.data.type==="stackfee-embed-height")f.style.height=e.data.height+"px"});&lt;/script&gt;</code></pre>
         </div>
       </div>
     </details>
@@ -535,7 +537,7 @@ footer strong { color: var(--text); font-weight: 600; }
 
   <section class="prose" aria-labelledby="whyTitle">
     <h2 id="whyTitle">What consolidating your stack into GoHighLevel saves</h2>
-    <p id="dynSummary">Tick the tools your business pays for to see your monthly and annual total — then compare it with GoHighLevel Starter ($97/mo) and Unlimited ($297/mo).</p>
+    <p id="dynSummary">Your <strong>6 tools</strong> cost <strong>$345/mo</strong> (<strong>$4,140/yr</strong>). GoHighLevel Starter is <strong>$97.00/mo</strong> ($1,164.00/yr) — <strong>$248.00/mo less</strong>. GoHighLevel Unlimited is <strong>$297.00/mo</strong> — <strong>$48.00/mo less</strong>. Best fit for your stack: <strong>GoHighLevel Starter</strong>, saving <strong>$248/mo</strong> (<strong>$2,976/yr</strong>).</p>
     <p>Most agencies and service businesses end up paying for the same job several times: a funnel builder, an email platform with a CRM, a booking tool, a form builder, an SMS service and a course or community platform. Each $12–$297 subscription looks small on its own; together they add up to several hundred dollars a month, and every one of them has its own login, billing cycle and per-use fees.</p>
     <p>GoHighLevel puts those tools in one platform: websites and funnels, email and SMS campaigns, CRM and pipelines, calendars, forms and surveys, workflow automation, courses and communities. The comparison above uses published USD list prices as of December 2026; if you pay annual discounts or usage fees on your current tools, enter the amount you actually pay so the numbers stay honest.</p>
   </section>
@@ -1277,8 +1279,9 @@ footer strong { color: var(--text); font-weight: 600; }
   }
   function snippet() {
     var ifr = '<iframe id="' + IFRAME_ID + '" src="' + embedUrl() + '" title="Agency Marketing Stack Cost Calculator — StackFee" style="width:100%;max-width:100%;border:0;height:680px" loading="lazy"></iframe>';
-    if (!autoResize || !autoResize.checked) return ifr;
-    return ifr + '\n' + '<script>addEventListener("message",function(e){var f=document.getElementById("' + IFRAME_ID + '");if(f&&e.source===f.contentWindow&&e.data&&e.data.type==="stackfee-embed-height")f.style.height=e.data.height+"px"});<\/script>';
+    var credit = '<p style="font:12px/1.4 system-ui,sans-serif;color:#64748b;margin:6px 0 0">Agency stack cost calculator by <a href="https://agency-stack-calculator.vercel.app/?utm_source=embed" target="_blank" rel="noopener">StackFee</a></p>';
+    if (!autoResize || !autoResize.checked) return ifr + '\n' + credit;
+    return ifr + '\n' + credit + '\n' + '<script>addEventListener("message",function(e){var f=document.getElementById("' + IFRAME_ID + '");if(f&&e.source===f.contentWindow&&e.data&&e.data.type==="stackfee-embed-height")f.style.height=e.data.height+"px"});<\/script>';
   }
 
   var previewTimer = null;

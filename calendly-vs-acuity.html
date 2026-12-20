@@ -351,7 +351,7 @@ footer strong { color: var(--text); font-weight: 600; }
     <section class="card inputs" aria-labelledby="inputsTitle">
       <div class="card-head">
         <h2 class="card-title" id="inputsTitle">Your scheduling needs</h2>
-        <span class="total-pill" id="sizePill"><strong>3</strong> seats</span>
+        <span class="total-pill" id="sizePill"><strong>3</strong> seats · 1 sub-account</span>
       </div>
 
       <div class="field">
@@ -395,22 +395,22 @@ footer strong { color: var(--text); font-weight: 600; }
 
       <section class="summaries" aria-label="Results summary">
         <div class="card summary summary-main">
-          <div class="cap" id="mainCap">Lowest cost at your size</div>
+          <div class="cap" id="mainCap">Lowest cost at your size · Acuity Standard</div>
           <div class="big"><span id="mainBig">$34</span><span class="unit">/mo</span></div>
-          <div class="sub" id="mainSub">—</div>
-          <div><span class="tag tag-best" id="mainTag">—</span></div>
+          <div class="sub" id="mainSub">= $408/yr · flat $34.00/mo (up to 6 calendars)</div>
+          <div><span class="tag tag-best" id="mainTag">3 seats · team scheduling on · monthly billing</span></div>
         </div>
         <div class="card summary">
-          <div class="cap" id="ghlCap">GoHighLevel flat rate · all-in-one</div>
+          <div class="cap" id="ghlCap">GoHighLevel flat rate · Starter</div>
           <div class="big"><span id="ghlBig">$97</span><span class="unit">/mo</span></div>
-          <div class="sub" id="ghlSub">—</div>
-          <div><span class="tag tag-quiet" id="ghlTag">—</span></div>
+          <div class="sub" id="ghlSub">Booking calendars, round-robin, CRM, email &amp; SMS, forms &amp; workflows · unlimited users · 3 sub-accounts — $63/mo more than Acuity Standard. Flat $97/mo at any team size.</div>
+          <div><span class="tag tag-quiet" id="ghlTag">Flat rate — unlimited users</span></div>
         </div>
         <div class="card summary">
           <div class="cap">Cheapest dedicated scheduling tool</div>
           <div class="big"><span id="dedBig">$34</span><span class="unit">/mo</span></div>
-          <div class="sub" id="dedSub">—</div>
-          <div><span class="tag tag-quiet" id="dedTag">—</span></div>
+          <div class="sub" id="dedSub">Acuity Standard · flat plan price (up to 6 calendars) · $408/yr</div>
+          <div><span class="tag tag-best" id="dedTag">Booking only — no CRM, email or funnels</span></div>
         </div>
       </section>
 
@@ -419,7 +419,7 @@ footer strong { color: var(--text); font-weight: 600; }
           <h2 class="card-title" id="chartTitle">Monthly cost at your size</h2>
           <span class="quiet small">cheapest fitting plan per platform</span>
         </div>
-        <div id="chart" class="chart"></div>
+        <div id="chart" class="chart"><div class="bar-row"><div class="bar-head"><span class="bar-name">Calendly Teams <span class="tag tag-quiet">Per seat</span></span><span class="bar-val">$60<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:61.9%"></div></div><div class="bar-sub">3 × $20.00/seat · $720.00/yr</div></div><div class="bar-row is-best"><div class="bar-head"><span class="bar-name">Acuity Standard <span class="tag tag-best">Lowest cost</span> <span class="tag tag-quiet">Per account</span></span><span class="bar-val">$34<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:35.1%"></div></div><div class="bar-sub">flat plan · $408.00/yr</div></div><div class="bar-row"><div class="bar-head"><span class="bar-name">SavvyCal Basic <span class="tag tag-quiet">Per seat</span></span><span class="bar-val">$36<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:37.1%"></div></div><div class="bar-sub">3 × $12.00/seat · $432.00/yr</div></div><div class="bar-row is-ls"><div class="bar-head"><span class="bar-name">GoHighLevel Starter <span class="tag tag-quiet">Flat rate · all-in-one</span></span><span class="bar-val">$97<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><div class="bar-sub">flat plan · $1,164.00/yr</div></div></div>
         <p class="hint">Lower is cheaper. Calendly and SavvyCal charge per seat; Acuity charges per account by calendar count; GoHighLevel is a flat subscription with unlimited users. Each bar is the cheapest plan that covers your seats and needs at list prices.</p>
       </section>
 
@@ -438,15 +438,15 @@ footer strong { color: var(--text); font-weight: 600; }
               <th scope="col">Annual total</th>
             </tr>
           </thead>
-          <tbody id="tableBody"></tbody>
+          <tbody id="tableBody"><tr><td class="cell-platform" data-label="Option"><div class="cell-val"><div class="pl-name">Calendly Teams <span class="tag tag-quiet">Cheapest Calendly</span></div><div class="cell-sub">Round-robin &amp; team scheduling · lead routing forms · Salesforce/HubSpot · unlimited event types</div></div></td><td data-label="Plan price"><div class="cell-val"><div>$20.00/seat/mo</div><div class="cell-sub">billed monthly</div></div></td><td data-label="Seats / billing basis"><div class="cell-val"><div>3 × $20.00</div><div class="cell-sub">3 seats billed</div></div></td><td data-label="Monthly total"><div class="cell-val"><div class="strong">$60.00</div></div></td><td data-label="Annual total"><div class="cell-val"><div>$720.00</div></div></td></tr><tr class="is-baseline"><td class="cell-platform" data-label="Option"><div class="cell-val"><div class="pl-name">Acuity Standard <span class="tag tag-best">Lowest cost</span></div><div class="cell-sub">Up to 6 calendars · text reminders · waitlist · packages, memberships &amp; gift certificates</div></div></td><td data-label="Plan price"><div class="cell-val"><div>$34.00/mo</div><div class="cell-sub">billed monthly</div></div></td><td data-label="Seats / billing basis"><div class="cell-val"><div>Flat</div><div class="cell-sub">covers 3 of 6 calendars</div></div></td><td data-label="Monthly total"><div class="cell-val"><div class="strong">$34.00</div></div></td><td data-label="Annual total"><div class="cell-val"><div>$408.00</div></div></td></tr><tr><td class="cell-platform" data-label="Option"><div class="cell-val"><div class="pl-name">SavvyCal Basic <span class="tag tag-quiet">Cheapest SavvyCal</span></div><div class="cell-sub">Unlimited links, polls &amp; calendars · round-robin, collective &amp; group links · workflows &amp; reminders · API/webhooks</div></div></td><td data-label="Plan price"><div class="cell-val"><div>$12.00/seat/mo</div><div class="cell-sub">billed monthly</div></div></td><td data-label="Seats / billing basis"><div class="cell-val"><div>3 × $12.00</div><div class="cell-sub">3 seats billed</div></div></td><td data-label="Monthly total"><div class="cell-val"><div class="strong">$36.00</div></div></td><td data-label="Annual total"><div class="cell-val"><div>$432.00</div></div></td></tr><tr><td class="cell-platform" data-label="Option"><div class="cell-val"><div class="pl-name">GoHighLevel Starter <span class="tag tag-quiet">Cheapest GoHighLevel</span> <span class="tag tag-quiet">All-in-one · flat rate</span></div><div class="cell-sub">All core features · booking calendars · round-robin · CRM &amp; pipelines · email &amp; SMS · 3 sub-accounts · unlimited users</div></div></td><td data-label="Plan price"><div class="cell-val"><div>$97.00/mo</div><div class="cell-sub">billed monthly</div></div></td><td data-label="Seats / billing basis"><div class="cell-val"><div>Flat</div><div class="cell-sub">unlimited users · 3 sub-accounts</div></div></td><td data-label="Monthly total"><div class="cell-val"><div class="strong">$97.00</div></div></td><td data-label="Annual total"><div class="cell-val"><div>$1,164.00</div></div></td></tr></tbody>
         </table>
-        <p class="hint" id="tableNote">—</p>
+        <p class="hint" id="tableNote">For 3 seats, team scheduling on and 1 client sub-account at list prices (monthly billing). Annual totals are what you pay over 12 months on that billing choice. USD, December 2026.</p>
       </section>
 
       <section class="card" aria-labelledby="allTitle">
         <div class="card-head">
           <h2 class="card-title" id="allTitle">Every plan at your size</h2>
-          <span class="quiet small" id="allCount">—</span>
+          <span class="quiet small" id="allCount">8 plans available</span>
         </div>
         <table class="cmp">
           <thead>
@@ -458,10 +458,10 @@ footer strong { color: var(--text); font-weight: 600; }
               <th scope="col">Notes</th>
             </tr>
           </thead>
-          <tbody id="allBody"></tbody>
+          <tbody id="allBody"><tr><td class="cell-platform" data-label="Plan"><div class="cell-val"><div class="pl-name">Calendly Teams <span class="tag tag-quiet">Cheapest Calendly</span></div><div class="cell-sub">Round-robin &amp; team scheduling · lead routing forms · Salesforce/HubSpot · unlimited event types</div></div></td><td data-label="Monthly"><div class="cell-val"><div class="strong">$60.00</div></div></td><td data-label="Annual"><div class="cell-val"><div>$720.00</div></div></td><td data-label="Capacity"><div class="cell-val"><div>Per seat (unlimited seats)</div></div></td><td data-label="Notes"><div class="cell-val"><div class="small">$20.00/seat/mo × 3</div></div></td></tr><tr><td class="cell-platform" data-label="Plan"><div class="cell-val"><div class="pl-name">Calendly Teams Plus</div><div class="cell-sub">Teams + Notetaker &amp; Callie AI · advanced admin controls</div></div></td><td data-label="Monthly"><div class="cell-val"><div class="strong">$96.00</div></div></td><td data-label="Annual"><div class="cell-val"><div>$1,152.00</div></div></td><td data-label="Capacity"><div class="cell-val"><div>Per seat (unlimited seats)</div></div></td><td data-label="Notes"><div class="cell-val"><div class="small">$32.00/seat/mo × 3</div></div></td></tr><tr class="is-baseline"><td class="cell-platform" data-label="Plan"><div class="cell-val"><div class="pl-name">Acuity Standard <span class="tag tag-best">Lowest cost</span></div><div class="cell-sub">Up to 6 calendars · text reminders · waitlist · packages, memberships &amp; gift certificates</div></div></td><td data-label="Monthly"><div class="cell-val"><div class="strong">$34.00</div></div></td><td data-label="Annual"><div class="cell-val"><div>$408.00</div></div></td><td data-label="Capacity"><div class="cell-val"><div>Up to 6 calendars</div></div></td><td data-label="Notes"><div class="cell-val"><div class="small">Flat rate per account</div></div></td></tr><tr><td class="cell-platform" data-label="Plan"><div class="cell-val"><div class="pl-name">Acuity Premium</div><div class="cell-sub">Up to 36 calendars · AI Booking Assistant · HIPAA BAA · hide Acuity branding · multiple time zones · API &amp; custom CSS</div></div></td><td data-label="Monthly"><div class="cell-val"><div class="strong">$69.00</div></div></td><td data-label="Annual"><div class="cell-val"><div>$828.00</div></div></td><td data-label="Capacity"><div class="cell-val"><div>Up to 36 calendars</div></div></td><td data-label="Notes"><div class="cell-val"><div class="small">Flat rate per account</div></div></td></tr><tr><td class="cell-platform" data-label="Plan"><div class="cell-val"><div class="pl-name">SavvyCal Basic <span class="tag tag-quiet">Cheapest SavvyCal</span></div><div class="cell-sub">Unlimited links, polls &amp; calendars · round-robin, collective &amp; group links · workflows &amp; reminders · API/webhooks</div></div></td><td data-label="Monthly"><div class="cell-val"><div class="strong">$36.00</div></div></td><td data-label="Annual"><div class="cell-val"><div>$432.00</div></div></td><td data-label="Capacity"><div class="cell-val"><div>Per seat (unlimited seats)</div></div></td><td data-label="Notes"><div class="cell-val"><div class="small">$12.00/seat/mo × 3</div></div></td></tr><tr><td class="cell-platform" data-label="Plan"><div class="cell-val"><div class="pl-name">SavvyCal Premium</div><div class="cell-sub">Basic + custom domain · remove SavvyCal branding · emails from your own address · delegated access · Stripe payments</div></div></td><td data-label="Monthly"><div class="cell-val"><div class="strong">$60.00</div></div></td><td data-label="Annual"><div class="cell-val"><div>$720.00</div></div></td><td data-label="Capacity"><div class="cell-val"><div>Per seat (unlimited seats)</div></div></td><td data-label="Notes"><div class="cell-val"><div class="small">$20.00/seat/mo × 3</div></div></td></tr><tr><td class="cell-platform" data-label="Plan"><div class="cell-val"><div class="pl-name">GoHighLevel Starter <span class="tag tag-quiet">Cheapest GoHighLevel</span></div><div class="cell-sub">All core features · booking calendars · round-robin · CRM &amp; pipelines · email &amp; SMS · 3 sub-accounts · unlimited users</div></div></td><td data-label="Monthly"><div class="cell-val"><div class="strong">$97.00</div></div></td><td data-label="Annual"><div class="cell-val"><div>$1,164.00</div></div></td><td data-label="Capacity"><div class="cell-val"><div>Unlimited users · 3 sub-accounts</div></div></td><td data-label="Notes"><div class="cell-val"><div class="small">Flat rate · unlimited users</div></div></td></tr><tr><td class="cell-platform" data-label="Plan"><div class="cell-val"><div class="pl-name">GoHighLevel Unlimited</div><div class="cell-sub">Everything in Starter · unlimited sub-accounts · API access · usage rebilling at cost</div></div></td><td data-label="Monthly"><div class="cell-val"><div class="strong">$297.00</div></div></td><td data-label="Annual"><div class="cell-val"><div>$3,564.00</div></div></td><td data-label="Capacity"><div class="cell-val"><div>Unlimited users &amp; sub-accounts</div></div></td><td data-label="Notes"><div class="cell-val"><div class="small">Flat rate · unlimited users</div></div></td></tr></tbody>
         </table>
         <p class="hint">Every plan that fits your seats and needs, cheapest first within each platform. Monthly figures use your billing choice (annual billing is shown as its monthly equivalent).</p>
-        <p class="hint" id="allSkipped" hidden></p>
+        <p class="hint" id="allSkipped" hidden>Not available or not modeled at your size: Calendly Standard — no round-robin/team scheduling; Calendly Standard Plus — no round-robin/team scheduling; Acuity Starter — 1 calendar max.</p>
       </section>
 
       <section class="card cta-card" aria-labelledby="ctaTitle">
@@ -480,7 +480,7 @@ footer strong { color: var(--text); font-weight: 600; }
 
   <section class="prose" aria-labelledby="howTitle">
     <h2 id="howTitle">How agency scheduling tool pricing works in 2026</h2>
-    <p id="dynSummary">Choose your seats, client accounts, round-robin needs and billing to see what each scheduling tool costs at your size.</p>
+    <p id="dynSummary">With <strong>3 seats</strong>, team scheduling <strong>on</strong>, <strong>1</strong> client sub-account and <strong>monthly billing</strong>, the lowest cost option is <strong>Acuity Standard</strong> at <strong>$34/mo</strong> ($408/yr). The others: SavvyCal Basic $36/mo, Calendly Teams $60/mo, GoHighLevel Starter $97/mo.</p>
     <p>Booking tools are sold in three different ways, and that is what decides your bill. <strong>Per-seat schedulers</strong> — Calendly and SavvyCal — charge for every person who connects a calendar and hosts meetings, so the cost rises in a straight line as the team grows (invitees book for free). <strong>Per-account schedulers</strong> — Acuity Scheduling — charge one flat price per account based on how many bookable calendars you need: 1, 6 or 36. <strong>Flat all-in-one platforms</strong> — GoHighLevel — charge one subscription with unlimited users and include the calendars, CRM, email and SMS in the same plan.</p>
     <p>Watch the feature gates rather than the sticker price. Calendly's round-robin and team scheduling, lead routing forms and Salesforce integration start on Teams ($20/seat monthly, $16 annual); Notetaker and Callie AI start on Standard Plus and Teams Plus. SavvyCal includes round-robin and collective links on every paid seat, and its Premium plan adds your own domain, branding removal and Stripe payments. Acuity's cheapest Starter plan has one calendar, so a team of two or more needs Standard (6 calendars) or Premium (36). GoHighLevel includes booking calendars and round-robin on both Starter and Unlimited.</p>
   </section>

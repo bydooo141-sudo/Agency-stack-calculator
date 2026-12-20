@@ -344,7 +344,7 @@ footer strong { color: var(--text); font-weight: 600; }
     <section class="card inputs" aria-labelledby="inputsTitle">
       <div class="card-head">
         <h2 class="card-title" id="inputsTitle">Your agency</h2>
-        <span class="total-pill" id="sizePill"><strong>10</strong> clients</span>
+        <span class="total-pill" id="sizePill"><strong>10</strong> clients · <strong>$1,500</strong>/mo</span>
       </div>
 
       <div class="field">
@@ -378,7 +378,7 @@ footer strong { color: var(--text); font-weight: 600; }
           <button type="button" class="seg-btn is-on" data-mode="unlimited" aria-pressed="true">GHL Unlimited $297</button>
           <button type="button" class="seg-btn" data-mode="saas" aria-pressed="false">GHL SaaS Pro $497</button>
         </div>
-        <p class="hint" id="modeHint">GoHighLevel Unlimited: one flat $297/mo for unlimited sub-accounts, contacts and users — your cost per client falls as you add clients.</p>
+        <p class="hint" id="modeHint">GoHighLevel Unlimited: one flat $297/mo for unlimited sub-accounts, contacts and users — your cost per client falls as you add clients. Rebilling at cost is included; rebilling with markup is not.</p>
       </div>
 
       <div class="field" id="stackField">
@@ -414,29 +414,29 @@ footer strong { color: var(--text); font-weight: 600; }
         <div class="card summary summary-main">
           <div class="cap" id="mainCap">Net profit · GoHighLevel Unlimited</div>
           <div class="big"><span id="mainBig">$8,703</span><span class="unit">/mo</span></div>
-          <div class="sub" id="mainSub">—</div>
-          <div><span class="tag tag-best" id="mainTag">—</span></div>
+          <div class="sub" id="mainSub">= $104,436/yr · $870.30 profit per client per month · revenue $15,000/mo</div>
+          <div><span class="tag tag-best" id="mainTag">10 clients · 58.0% margin · monthly GHL billing</span></div>
         </div>
         <div class="card summary">
           <div class="cap">Profit margin</div>
           <div class="big"><span id="marginBig">58.0%</span></div>
-          <div class="sub" id="marginSub">—</div>
-          <div><span class="tag tag-quiet" id="marginTag">—</span></div>
+          <div class="sub" id="marginSub">Revenue $15,000/mo − tools $297 − delivery $6,000 = $8,703/mo</div>
+          <div><span class="tag tag-best" id="marginTag">50%+ net margin</span></div>
         </div>
         <div class="card summary">
           <div class="cap">SaaS-mode reselling upside</div>
           <div class="big"><span id="saasBig">$770</span><span class="unit">/mo</span></div>
-          <div class="sub" id="saasSub">—</div>
-          <div><span class="tag tag-best" id="saasTag">—</span></div>
+          <div class="sub" id="saasSub">Founder $497/mo vs Unlimited $297/mo (+$200/mo): $97 × 10 clients = $970/mo software revenue. Break-even resale price: $20/client.</div>
+          <div><span class="tag tag-best" id="saasTag">Profitable at $97/client</span></div>
         </div>
       </section>
 
       <section class="card" aria-labelledby="chartTitle">
         <div class="card-head">
           <h2 class="card-title" id="chartTitle">Monthly tool cost by setup</h2>
-          <span class="quiet small" id="chartNote">lower is cheaper</span>
+          <span class="quiet small" id="chartNote">lower is cheaper · bars = monthly tool cost</span>
         </div>
-        <div id="chart" class="chart"></div>
+        <div id="chart" class="chart"><div class="bar-row"><div class="bar-head"><span class="bar-name">Separate stack (per client)</span><span class="bar-val">$850<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:100.0%"></div></div><div class="bar-sub">$85/client · net profit $8,150/mo ($97,800/yr)</div></div><div class="bar-row is-ls"><div class="bar-head"><span class="bar-name">GoHighLevel Unlimited <span class="tag tag-quiet">Your setup</span></span><span class="bar-val">$297<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:34.9%"></div></div><div class="bar-sub">$29.70/client · net profit $8,703/mo ($104,436/yr)</div></div><div class="bar-row is-best"><div class="bar-head"><span class="bar-name">GoHighLevel Founder (SaaS Pro) <span class="tag tag-best">Highest net profit</span></span><span class="bar-val">$497<span class="quiet small"> /mo</span></span></div><div class="bar-track"><div class="bar-fill" style="width:58.5%"></div></div><div class="bar-sub">$49.70/client · net profit $9,473/mo ($113,676/yr)</div></div></div>
         <p class="hint">Bars show what tools cost each month at your client count. A per-client stack multiplies by your clients; GoHighLevel Unlimited ($297/mo) and Founder (SaaS Pro, $497/mo) are flat. Net profit under each setup is shown below each bar.</p>
       </section>
 
@@ -457,7 +457,7 @@ footer strong { color: var(--text); font-weight: 600; }
               <th scope="col">Margin</th>
             </tr>
           </thead>
-          <tbody id="tableBody"></tbody>
+          <tbody id="tableBody"><tr><td class="cell-platform" data-label="Setup"><div class="cell-val"><div class="pl-name">Separate stack (per client)</div><div class="cell-sub">Per-client tools at $85/client/mo</div></div></td><td data-label="Tool cost /mo"><div class="cell-val"><div class="">$850.00</div><div class="cell-sub">$85/client × 10</div></div></td><td data-label="Revenue /mo"><div class="cell-val"><div>$15,000.00</div><div class="cell-sub">10 × $1,500 retainer</div></div></td><td data-label="Delivery /mo"><div class="cell-val"><div>$6,000.00</div><div class="cell-sub">10 × $600 per client</div></div></td><td data-label="Net profit /mo"><div class="cell-val"><div class="strong">$8,150.00</div><div class="cell-sub">$815 per client</div></div></td><td data-label="Net profit /yr"><div class="cell-val"><div>$97,800.00</div></div></td><td data-label="Margin"><div class="cell-val"><div>54.3% <span class="tag tag-best">50%+</span></div></div></td></tr><tr><td class="cell-platform" data-label="Setup"><div class="cell-val"><div class="pl-name">GoHighLevel Unlimited <span class="tag tag-quiet">Your setup</span></div><div class="cell-sub">Flat monthly plan — unlimited clients</div></div></td><td data-label="Tool cost /mo"><div class="cell-val"><div class="strong">$297.00</div><div class="cell-sub">flat plan · $29.70/client at 10 clients</div></div></td><td data-label="Revenue /mo"><div class="cell-val"><div>$15,000.00</div><div class="cell-sub">10 × $1,500 retainer</div></div></td><td data-label="Delivery /mo"><div class="cell-val"><div>$6,000.00</div><div class="cell-sub">10 × $600 per client</div></div></td><td data-label="Net profit /mo"><div class="cell-val"><div class="strong">$8,703.00</div><div class="cell-sub">$870.30 per client</div></div></td><td data-label="Net profit /yr"><div class="cell-val"><div>$104,436.00</div></div></td><td data-label="Margin"><div class="cell-val"><div>58.0% <span class="tag tag-best">50%+</span></div></div></td></tr><tr class="is-baseline"><td class="cell-platform" data-label="Setup"><div class="cell-val"><div class="pl-name">GoHighLevel Founder (SaaS Pro) <span class="tag tag-best">Highest net profit</span> <span class="tag tag-quiet">Includes software resale</span></div><div class="cell-sub">Software resold at $97/client/mo</div></div></td><td data-label="Tool cost /mo"><div class="cell-val"><div class="">$497.00</div><div class="cell-sub">flat plan · $49.70/client at 10 clients</div></div></td><td data-label="Revenue /mo"><div class="cell-val"><div>$15,970.00</div><div class="cell-sub">retainers $15,000 + software $970</div></div></td><td data-label="Delivery /mo"><div class="cell-val"><div>$6,000.00</div><div class="cell-sub">10 × $600 per client</div></div></td><td data-label="Net profit /mo"><div class="cell-val"><div class="strong">$9,473.00</div><div class="cell-sub">$947.30 per client</div></div></td><td data-label="Net profit /yr"><div class="cell-val"><div>$113,676.00</div></div></td><td data-label="Margin"><div class="cell-val"><div>59.3% <span class="tag tag-best">50%+</span></div></div></td></tr></tbody>
         </table>
         <p class="hint">For <strong id="tableNote">10 clients at $1,500/mo</strong>. Revenue in the Founder (SaaS Pro) row includes software resold at <strong id="resaleNote">$97/client/mo</strong>. Margin = net profit ÷ revenue. Delivery cost is your team/contractor cost per client × clients. USD list prices, December 2026.</p>
       </section>
@@ -479,7 +479,7 @@ footer strong { color: var(--text); font-weight: 600; }
 
   <section class="prose" aria-labelledby="howTitle">
     <h2 id="howTitle">How agency retainer margin works</h2>
-    <p id="dynSummary">Change your clients, retainer, delivery cost and tool setup to see your net profit and margin.</p>
+    <p id="dynSummary">With <strong>10 clients</strong> at <strong>$1,500/mo</strong> each, revenue is <strong>$15,000/mo</strong> and delivery costs <strong>$6,000/mo</strong>. A separate stack at $85/client costs <strong>$850/mo</strong>; GoHighLevel Unlimited is <strong>$297/mo</strong> ($29.70/client) and Founder (SaaS Pro) is <strong>$497/mo</strong>. Your setup — <strong>GoHighLevel Unlimited</strong> — nets <strong>$8,703/mo</strong> ($104,436/yr) at a <strong>58.0%</strong> margin. Reselling software at $97/client on Founder would add <strong>$770/mo</strong> of profit compared with Unlimited (break-even: $20/client).</p>
     <p>The formula is simple: <strong>revenue − tool cost − delivery cost = net profit</strong>, and <strong>margin % = net profit ÷ revenue</strong>. Revenue is your clients multiplied by the average monthly retainer (plus any software you resell in SaaS mode). Tool cost is either a per-client stack — multiplied by your client count — or one flat GoHighLevel subscription. Delivery cost is what it costs you in team or contractor time to serve each client.</p>
     <p>The leverage comes from flat pricing. A per-client stack grows in a straight line: at $85 per client per month, 10 clients cost $850/mo and 30 clients cost $2,550/mo. GoHighLevel Unlimited is $297/mo whether you have 3 clients or 50 — that is $29.70 per client at 10 clients and $5.94 at 50 — and Founder (SaaS Pro) is $497/mo. Every extra client after that adds its retainer minus delivery cost straight to your net profit.</p>
   </section>
