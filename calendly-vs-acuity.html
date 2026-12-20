@@ -281,6 +281,7 @@ input[type=range]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 
 .prose { margin-top: 36px; }
 .prose h2 { font-size: 21px; letter-spacing: -0.015em; margin: 34px 0 10px; line-height: 1.25; }
 .prose h2:first-child { margin-top: 0; }
+.privacy h3 { font-size: 16px; margin: 0 0 4px; letter-spacing: -0.01em; }
 .prose p { margin: 0 0 12px; max-width: 74ch; line-height: 1.62; }
 .prose a { text-underline-offset: 2px; }
 .faq { display: grid; gap: 10px; margin-top: 14px; }
@@ -566,8 +567,26 @@ footer strong { color: var(--text); font-weight: 600; }
     </ul>
   </section>
 
+  <section class="prose privacy" id="privacy" aria-labelledby="privacyTitle">
+    <h2 id="privacyTitle">Privacy policy</h2>
+    <p class="quiet small">Last updated: December 20, 2026</p>
+    <p>StackFee Agency Stack Calculator is a free, static information page. You do not need an account, and we do not ask you for personal information to use it.</p>
+    <h3>What this site collects</h3>
+    <p><strong>Calculator inputs stay in your browser.</strong> The seats, contacts, prices and other figures you enter are calculated on your device and are not sent to us.</p>
+    <p><strong>Local storage.</strong> To remember the inputs and toggles you last used, this page saves them in your browser's local storage (keys prefixed <code>stc_</code>). That data stays on your device, is not a cookie, and is not sent to us. Clearing your browser storage removes it.</p>
+    <p><strong>Hosting logs.</strong> This site is hosted on Vercel, which processes standard technical request data (such as IP address, browser type and pages requested) to deliver the page and protect the service from abuse. We do not use these logs to identify individual visitors.</p>
+    <p><strong>No analytics or advertising cookies.</strong> This site sets no cookies of its own and runs no third-party analytics, advertising, retargeting or social tracking technology.</p>
+    <h3>Cookies and third-party technology from affiliate links</h3>
+    <p>Some outbound links on this page are affiliate links (currently the GoHighLevel links, marked <code>rel="sponsored"</code>). If you click one, GoHighLevel (HighLevel) and the services that track the referral may place a cookie or similar third-party technology in your browser to record that you came from this site and, if you sign up, to credit the referral. That cookie is set by the partner, not by this site. HighLevel's privacy policy states that if you visit or use its platform through an affiliate referral link, it shares information about you with the referral partner, including your name, email address and account plan — see <a href="https://www.gohighlevel.com/privacy-policy/" target="_blank" rel="noopener">HighLevel's privacy policy</a>.</p>
+    <p>You can stop or remove these cookies at any time: block third-party cookies or clear cookies in your browser settings, use a private browsing window, or use your browser's cookie controls. Blocking cookies does not stop the link from opening the partner's site — you can still visit GoHighLevel directly.</p>
+    <h3>Links to other sites</h3>
+    <p>This page links to the official pricing pages of the platforms compared above, and to other StackFee tools. When you follow those links, the other site's own privacy policy applies.</p>
+    <h3>Your choices and contact</h3>
+    <p>Because this site does not collect personal information from visitors, there is nothing here for us to access, correct or delete about you. Questions about this policy can be sent to StackFee via <a href="https://x.com/stackfee_hq" target="_blank" rel="noopener">@stackfee_hq on X</a>.</p>
+  </section>
+
   <footer>
-    <p><strong>Affiliate disclosure:</strong> Some links on this page are affiliate links, including the GoHighLevel links. If you sign up through them, we may earn a commission at no extra cost to you. The comparison is calculated from the published list prices shown and is not influenced by commissions.</p>
+    <p><strong>Affiliate disclosure:</strong> Some links on this page are affiliate links, including the GoHighLevel links. If you sign up through them, we may earn a commission at no extra cost to you. The comparison is calculated from the published list prices shown and is not influenced by commissions. See the <a href="#privacy">Privacy policy</a> for how cookies and referral tracking work.</p>
     <p><strong>Prices verified December 2026.</strong> Rates are USD list prices based on each provider's official pricing page and documentation unless marked as an estimate. They exclude taxes, annual discounts on competitor tools where noted, usage fees, optional add-ons and currency conversion. Providers can change pricing at any time — confirm on the official page before signing up. This calculator is for information only and is not financial, tax or legal advice. Independent tool; not endorsed by any provider listed.</p>
     <p><a href="/#embedWidget">Free widget: embed the Agency Stack Calculator on your site →</a></p>
   </footer>
