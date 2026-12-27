@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /go/
 
 Sitemap: https://agency-stack-calculator.vercel.app/sitemap.xml

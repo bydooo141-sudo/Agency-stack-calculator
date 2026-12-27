@@ -1,0 +1,187 @@
+{
+  "site": "https://agency-stack-calculator.vercel.app",
+  "generator": "scripts/build_go_redirects.py",
+  "note": "Generated file. Do not edit by hand; run scripts/build_go_redirects.py.",
+  "redirects": {
+    "/go/highlevel/agency-ai-chatbot-cost": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-agency-ai-chatbot-cost",
+      "page": "agency-ai-chatbot-cost.html",
+      "file": "go/highlevel/agency-ai-chatbot-cost.html",
+      "target": "https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/agency-ai-chatbot-cost-pricing": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-agency-ai-chatbot-cost",
+      "page": "agency-ai-chatbot-cost.html",
+      "file": "go/highlevel/agency-ai-chatbot-cost-pricing.html",
+      "target": "https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/agency-margin-calculator": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-agency-margin-calculator",
+      "page": "agency-margin-calculator.html",
+      "file": "go/highlevel/agency-margin-calculator.html",
+      "target": "https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/agency-margin-calculator-pricing": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-agency-margin-calculator",
+      "page": "agency-margin-calculator.html",
+      "file": "go/highlevel/agency-margin-calculator-pricing.html",
+      "target": "https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/calendly-vs-acuity": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-calendly-vs-acuity",
+      "page": "calendly-vs-acuity.html",
+      "file": "go/highlevel/calendly-vs-acuity.html",
+      "target": "https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/calendly-vs-acuity-pricing": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-calendly-vs-acuity",
+      "page": "calendly-vs-acuity.html",
+      "file": "go/highlevel/calendly-vs-acuity-pricing.html",
+      "target": "https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/community-platform-cost": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-community-platform-cost",
+      "page": "community-platform-cost.html",
+      "file": "go/highlevel/community-platform-cost.html",
+      "target": "https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/community-platform-cost-pricing": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-community-platform-cost",
+      "page": "community-platform-cost.html",
+      "file": "go/highlevel/community-platform-cost-pricing.html",
+      "target": "https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/crm-seat-calculator": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-crm-seat-calculator",
+      "page": "crm-seat-calculator.html",
+      "file": "go/highlevel/crm-seat-calculator.html",
+      "target": "https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/crm-seat-calculator-pricing": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-crm-seat-calculator",
+      "page": "crm-seat-calculator.html",
+      "file": "go/highlevel/crm-seat-calculator-pricing.html",
+      "target": "https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/form-builder-cost": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-form-builder-cost",
+      "page": "form-builder-cost.html",
+      "file": "go/highlevel/form-builder-cost.html",
+      "target": "https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/form-builder-cost-pricing": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-form-builder-cost",
+      "page": "form-builder-cost.html",
+      "file": "go/highlevel/form-builder-cost-pricing.html",
+      "target": "https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/funnel-builder-cost": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-funnel-builder-cost",
+      "page": "funnel-builder-cost.html",
+      "file": "go/highlevel/funnel-builder-cost.html",
+      "target": "https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/funnel-builder-cost-pricing": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-funnel-builder-cost",
+      "page": "funnel-builder-cost.html",
+      "file": "go/highlevel/funnel-builder-cost-pricing.html",
+      "target": "https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/home": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-index",
+      "page": "index.html",
+      "file": "go/highlevel/home.html",
+      "target": "https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/home-pricing": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-index",
+      "page": "index.html",
+      "file": "go/highlevel/home-pricing.html",
+      "target": "https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/reputation-software-cost": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-reputation-software-cost",
+      "page": "reputation-software-cost.html",
+      "file": "go/highlevel/reputation-software-cost.html",
+      "target": "https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/reputation-software-cost-pricing": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-reputation-software-cost",
+      "page": "reputation-software-cost.html",
+      "file": "go/highlevel/reputation-software-cost-pricing.html",
+      "target": "https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/sms-marketing-calculator": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-sms-marketing-calculator",
+      "page": "sms-marketing-calculator.html",
+      "file": "go/highlevel/sms-marketing-calculator.html",
+      "target": "https://www.gohighlevel.com/?fp_ref=byungdoo-e47b11"
+    },
+    "/go/highlevel/sms-marketing-calculator-pricing": {
+      "affiliate": "gohighlevel.com",
+      "affiliate_slug": "highlevel",
+      "label": "GoHighLevel",
+      "source": "agency-stack-calculator-sms-marketing-calculator",
+      "page": "sms-marketing-calculator.html",
+      "file": "go/highlevel/sms-marketing-calculator-pricing.html",
+      "target": "https://www.gohighlevel.com/pricing?fp_ref=byungdoo-e47b11"
+    }
+  }
+}

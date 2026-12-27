@@ -41,7 +41,9 @@ Ten calculators, all linked from the 10-link top navigation of every page:
 | `embed.html` | Lightweight, responsive iframe widget (`/embed`) — compact version of the Agency Stack Calculator with bottom attribution bar. Query params: `subaccounts` (alias `accounts`), `billing=monthly|annual`, and any tool id as a monthly price (`funnels`, `email`, `booking`, `forms`, `sms`, `courses`, `custom`; `0`/`off` unchecks it; `custom_name` names the custom tool). `noindex`, sends `stackfee-embed-height` postMessage for auto-resizing. |
 | `vercel.json` | Clean URLs (`cleanUrls: true`), security headers and cache headers for Vercel (all 10 routes). `/((?!embed).*)` keeps `X-Frame-Options: SAMEORIGIN`; `/embed` omits it and sends `Content-Security-Policy: frame-ancestors *` |
 | `scripts/prerender.py` | Pre-renders the default calculation results into the static HTML of all 10 pages (QuickJS + DOM stub; `--check` verifies the static HTML matches what JS computes on load) |
-| `robots.txt` | Allows all crawlers + sitemap URL |
+| `scripts/build_go_redirects.py` · `scripts/affiliate_redirects.json` | Routes every `a[data-affiliate]` link through a static first-party `/go/highlevel/<page>` redirect page (a `-pricing` variant for the `/pricing` destination); `--check` verifies affiliate hrefs, redirect pages, robots.txt and sitemap are in sync (idempotent — run after adding/changing an affiliate link) |
+| `go/highlevel/*.html` | Generated redirect pages (`noindex, nofollow`, 20 pages): load `/_vercel/insights/script.js` so the visit is counted as a page view in Vercel Web Analytics, queue an `affiliate_redirect` event, then `location.replace()` to the exact original GoHighLevel affiliate URL (`fp_ref` intact) after ~200 ms; `<meta http-equiv="refresh" content="1;url=…">` and a manual Continue link are the no-JS fallbacks |
+| `robots.txt` | Allows all crawlers; disallows `/go/` redirect pages + sitemap URL |
 | `sitemap.xml` | Sitemap with all ten calculator URLs (`lastmod 2026-12-19`) |
 | `README.md` | This file |
 
